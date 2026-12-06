@@ -313,14 +313,13 @@ export function renderQuestion(view) {
   const side = [form];
 
   if (graded) {
-    const feedback = h('section', { class: 'feedback', 'aria-label': 'Feedback' },
-      h('h3', { tabindex: '-1', 'data-focus': true, text: graded.correct ? 'All fields correct' : 'Check the answers below' }),
-      graded.results.map(r => h('div', { class: 'fb-row' },
-        h('span', { class: 'fb-field', text: FIELD_LABELS[r.field] }),
+    // Each result sits directly under its own answer box.
+    [...form.children].slice(0, q.fields.length).forEach((el, i) => {
+      const r = graded.results.find(x => x.field === q.fields[i].field);
+      el.append(h('div', { class: `fb-inline ${r.correct ? 'right' : 'wrong'}` },
         h('span', { class: 'fb-status', text: (STATUS_TEXT[r.status] || STATUS_TEXT.incorrect)(r) }),
-        h('span', { class: 'fb-given', text: r.given ? `Your answer: ${r.given}` : 'Your answer: (none)' }),
-        answerLines(r.field, q.species))));
-    side.push(feedback);
+        answerLines(r.field, q.species)));
+    });
 
     if (q.gallery.length) {
       side.push(h('p', {}, h('a', { href: `#gallery/${q.species.id}`, target: '_blank', rel: 'noopener', text: 'All photos of this species' })));

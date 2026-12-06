@@ -199,3 +199,9 @@ body:has(.home-grid) .wrap { max-width: 100rem; padding-left: 2rem; padding-righ
   .by-feature { grid-template-rows: none; }
   .tile { aspect-ratio: 4 / 3; }
 }
+
+/* Inline answer feedback */
+.fb-inline { display: flex; flex-wrap: wrap; column-gap: .6rem; margin-top: .25rem; font-size: .95rem; line-height: 1.35; }
+.fb-inline .fb-status { font-weight: 600; }
+.fb-inline.right .fb-status { color: #1e6b34; }
+.fb-inline.wrong .fb-status { color: #a1261b; }

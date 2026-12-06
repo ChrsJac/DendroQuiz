@@ -4,3 +4,4 @@ DECISIONS.md
 CHECKLIST.md
 .DS_Store
 __pycache__/
+.claude/
