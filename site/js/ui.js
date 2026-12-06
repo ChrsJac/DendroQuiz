@@ -2,7 +2,7 @@
 import { FEATURES, FEATURE_LABELS, config } from './config.js';
 import { h } from './dom.js';
 import { FIELDS, FIELD_LABELS, candidatesFor } from './grade.js';
-import { familyList, genusList, poolInfo, validate, summarize, textAllowed, listToCsv, csvToList } from './quiz.js';
+import { familyList, genusList, validate, summarize, textAllowed, listToCsv, csvToList } from './quiz.js';
 import { createGallery } from './gallery.js';
 
 const POOLS = [
@@ -80,7 +80,6 @@ export function renderConfigure(initial, data, progress, handlers) {
     PROMPTS.map(([v, l]) => h('option', { value: v, selected: v === s.prompt || undefined, text: l })));
   refs.promptWrap = h('div', { class: 'field' }, h('label', { for: 'prompt', text: 'I am given' }), refs.promptSel);
   refs.listEditor = buildListEditor(() => s, data, ids => set({ customIds: ids }));
-  refs.count = h('p', { class: 'note', 'aria-live': 'polite' });
   refs.msg = h('p', { class: 'msg-line', role: 'status' });
 
   const onFeat = list => set({ features: list.filter(i => i.checked).map(i => i.value) });
@@ -103,7 +102,7 @@ export function renderConfigure(initial, data, progress, handlers) {
         if (key === 'custom') return h('div', {}, el, refs.listEditor);
         return el;
       }),
-      refs.count),
+      ),
     h('div', { class: 'cfg', role: 'group', 'aria-labelledby': 'cfg-2' },
       h('h3', { id: 'cfg-2', text: 'Mode' }),
       h('div', { class: 'choice' },
@@ -150,10 +149,6 @@ export function renderConfigure(initial, data, progress, handlers) {
   refs.feat.forEach(i => { i.disabled = false; });
 
   function refresh() {
-    const info = poolInfo(s, data);
-    let text = `${info.poolSize} species in pool.`;
-    if (!s.textOnly && info.skippable) text += ` ${info.skippable} with no photos for the chosen features will be skipped.`;
-    refs.count.textContent = text;
     refs.family.disabled = s.pool !== 'family';
     refs.genus.disabled = s.pool !== 'genus';
     refs.listEditor.hidden = s.pool !== 'custom';
