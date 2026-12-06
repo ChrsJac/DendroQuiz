@@ -1,0 +1,129 @@
+import { loadData } from './data.js';
+import { loadSettings, saveSettings, loadProgress, saveProgress, clearAll } from './storage.js';
+import { defaultSettings, buildSession, gradeQuestion, recordResult } from './quiz.js';
+import { renderConfigure, renderQuestion, renderSummary, renderGallery, renderAbout, renderError } from './ui.js';
+
+const mainEl = document.getElementById('main');
+const state = { data: null, settings: null, progress: {}, session: null };
+
+// Move focus to the first element marked data-focus (or to <main>), so screen readers announce the change.
+function mount(el) {
+  mainEl.replaceChildren(el);
+  const target = el.querySelector('[data-focus]') || mainEl;
+  target.focus({ preventScroll: false });
+}
+
+function renderQuiz() {
+  if (state.session) return renderSession();
+  mount(renderConfigure(state.settings, state.data, state.progress, {
+    onChange: s => {
+      state.settings = s;
+      saveSettings(s);
+    },
+    onStart: s => startSession(s),
+    onClear: () => {
+      if (!window.confirm('Clear your saved settings and progress in this browser?')) return;
+      clearAll();
+      state.progress = {};
+      state.settings = defaultSettings(state.data);
+      renderQuiz();
+    },
+  }));
+}
+
+function startSession(settings) {
+  state.settings = settings;
+  saveSettings(settings);
+  const session = buildSession(settings, state.data, state.progress);
+  if (!session.questions.length) {
+    return session.skipped
+      ? `No questions: ${session.skipped} species skipped for lacking photos in the chosen features.`
+      : 'No questions could be built from this pool.';
+  }
+  state.session = session;
+  renderQuiz();
+  return '';
+}
+
+function renderSession() {
+  const s = state.session;
+  if (s.phase === 'summary') {
+    mount(renderSummary(s, {
+      onRetry: ids => retry(ids),
+      onNew: () => {
+        state.session = null;
+        renderQuiz();
+      },
+    }));
+    return;
+  }
+  mount(renderQuestion({
+    question: s.questions[s.index],
+    number: s.index + 1,
+    total: s.questions.length,
+    current: s.current,
+    onSubmit: answers => submit(answers),
+    onNext: () => next(),
+    onEnd: () => {
+      s.phase = 'summary';
+      renderSession();
+    },
+  }));
+}
+
+function submit(answers) {
+  const s = state.session;
+  if (s.current) return;
+  const q = s.questions[s.index];
+  const graded = gradeQuestion(q, answers, s.settings.strict);
+  s.current = { answers, graded };
+  s.results.push({ species: q.species, fields: graded.results, correct: graded.correct });
+  state.progress = recordResult(state.progress, q.species.id, graded.correct);
+  saveProgress(state.progress);
+  renderSession();
+}
+
+function next() {
+  const s = state.session;
+  s.current = null;
+  s.index++;
+  if (s.index >= s.questions.length) s.phase = 'summary';
+  renderSession();
+}
+
+function retry(ids) {
+  const prev = state.session;
+  const session = buildSession(prev.settings, state.data, state.progress, { ids });
+  if (!session.questions.length) return;
+  state.session = session;
+  renderSession();
+}
+
+function route() {
+  const name = decodeURIComponent(window.location.hash.replace(/^#\/?/, ''));
+  if (name === 'about') {
+    mount(renderAbout());
+  } else if (name === 'gallery' || name.startsWith('gallery/')) {
+    mount(renderGallery(state.data, name.split('/')[1] || ''));
+  } else {
+    renderQuiz();
+  }
+}
+
+async function init() {
+  try {
+    state.data = await loadData();
+  } catch (err) {
+    mainEl.replaceChildren(renderError(err));
+    return;
+  }
+  state.progress = loadProgress();
+  state.settings = { ...defaultSettings(state.data), ...loadSettings() };
+  if (state.data.fixtures) {
+    document.body.dataset.fixtures = 'true';
+  }
+  window.addEventListener('hashchange', route);
+  route();
+}
+
+init();

@@ -1,0 +1,325 @@
+{
+  "sp001": {
+    "foliage": [
+      {
+        "id": "fx-001",
+        "file": "placeholder.svg",
+        "feature": "foliage",
+        "title": "Fixture placeholder",
+        "description": "Test fixture image, foliage.",
+        "author": "Test fixture",
+        "credit": "Placeholder image generated for tests",
+        "organization": "DendroQuiz test fixtures",
+        "license": "CC0 1.0 (test fixture)",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_name": "Fixture (not a real photo)",
+        "source_url": "",
+        "date_taken": "2026-01-01",
+        "acquired": "2026-12-01",
+        "status": "approved"
+      },
+      {
+        "id": "fx-002",
+        "file": "placeholder.svg",
+        "feature": "foliage",
+        "title": "Fixture placeholder",
+        "description": "Test fixture image, foliage.",
+        "author": "Test fixture",
+        "credit": "Placeholder image generated for tests",
+        "organization": "DendroQuiz test fixtures",
+        "license": "CC0 1.0 (test fixture)",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_name": "Fixture (not a real photo)",
+        "source_url": "",
+        "date_taken": "2026-01-01",
+        "acquired": "2026-12-01",
+        "status": "approved"
+      },
+      {
+        "id": "fx-003",
+        "file": "placeholder.svg",
+        "feature": "foliage",
+        "title": "Fixture placeholder",
+        "description": "Test fixture image, foliage.",
+        "author": "Test fixture",
+        "credit": "Placeholder image generated for tests",
+        "organization": "DendroQuiz test fixtures",
+        "license": "CC0 1.0 (test fixture)",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_name": "Fixture (not a real photo)",
+        "source_url": "",
+        "date_taken": "2026-01-01",
+        "acquired": "2026-12-01",
+        "status": "approved"
+      }
+    ],
+    "bark": [
+      {
+        "id": "fx-004",
+        "file": "placeholder.svg",
+        "feature": "bark",
+        "title": "Fixture placeholder",
+        "description": "Test fixture image, bark.",
+        "author": "Test fixture",
+        "credit": "Placeholder image generated for tests",
+        "organization": "DendroQuiz test fixtures",
+        "license": "CC0 1.0 (test fixture)",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_name": "Fixture (not a real photo)",
+        "source_url": "",
+        "date_taken": "2026-01-01",
+        "acquired": "2026-12-01",
+        "status": "approved"
+      },
+      {
+        "id": "fx-005",
+        "file": "placeholder.svg",
+        "feature": "bark",
+        "title": "Fixture placeholder",
+        "description": "Test fixture image, bark.",
+        "author": "Test fixture",
+        "credit": "Placeholder image generated for tests",
+        "organization": "DendroQuiz test fixtures",
+        "license": "CC0 1.0 (test fixture)",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_name": "Fixture (not a real photo)",
+        "source_url": "",
+        "date_taken": "2026-01-01",
+        "acquired": "2026-12-01",
+        "status": "unreviewed"
+      }
+    ],
+    "fruit": [
+      {
+        "id": "fx-006",
+        "file": "placeholder.svg",
+        "feature": "fruit",
+        "title": "Fixture placeholder",
+        "description": "Test fixture image, fruit.",
+        "author": "Test fixture",
+        "organization": "DendroQuiz test fixtures",
+        "license": "CC0 1.0 (test fixture)",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_name": "Fixture (not a real photo)",
+        "source_url": "",
+        "date_taken": "2026-01-01",
+        "acquired": "2026-12-01",
+        "status": "approved"
+      }
+    ]
+  },
+  "sp004": {
+    "foliage": [
+      {
+        "id": "fx-007",
+        "file": "placeholder.svg",
+        "feature": "foliage",
+        "title": "Fixture placeholder",
+        "description": "Test fixture image, foliage.",
+        "author": "Test fixture",
+        "credit": "Placeholder image generated for tests",
+        "organization": "DendroQuiz test fixtures",
+        "license": "CC0 1.0 (test fixture)",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_name": "Fixture (not a real photo)",
+        "source_url": "",
+        "date_taken": "2026-01-01",
+        "acquired": "2026-12-01",
+        "status": "approved"
+      },
+      {
+        "id": "fx-008",
+        "file": "placeholder.svg",
+        "feature": "foliage",
+        "title": "Fixture placeholder",
+        "description": "Test fixture image, foliage.",
+        "author": "Test fixture",
+        "credit": "Placeholder image generated for tests",
+        "organization": "DendroQuiz test fixtures",
+        "license": "CC0 1.0 (test fixture)",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_name": "Fixture (not a real photo)",
+        "source_url": "",
+        "date_taken": "2026-01-01",
+        "acquired": "2026-12-01",
+        "status": "approved"
+      }
+    ],
+    "bark": [
+      {
+        "id": "fx-009",
+        "file": "placeholder.svg",
+        "feature": "bark",
+        "title": "Fixture placeholder",
+        "description": "Test fixture image, bark.",
+        "author": "Test fixture",
+        "credit": "Placeholder image generated for tests",
+        "organization": "DendroQuiz test fixtures",
+        "license": "CC0 1.0 (test fixture)",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_name": "Fixture (not a real photo)",
+        "source_url": "",
+        "date_taken": "2026-01-01",
+        "acquired": "2026-12-01",
+        "status": "approved"
+      }
+    ]
+  },
+  "sp005": {
+    "foliage": [
+      {
+        "id": "fx-010",
+        "file": "placeholder.svg",
+        "feature": "foliage",
+        "title": "Fixture placeholder",
+        "description": "Test fixture image, foliage.",
+        "author": "Test fixture",
+        "credit": "Placeholder image generated for tests",
+        "organization": "DendroQuiz test fixtures",
+        "license": "CC0 1.0 (test fixture)",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_name": "Fixture (not a real photo)",
+        "source_url": "",
+        "date_taken": "2026-01-01",
+        "acquired": "2026-12-01",
+        "status": "unreviewed"
+      }
+    ]
+  },
+  "sp006": {
+    "foliage": [
+      {
+        "id": "fx-011",
+        "file": "placeholder.svg",
+        "feature": "foliage",
+        "title": "Fixture placeholder",
+        "description": "Test fixture image, foliage.",
+        "author": "Test fixture",
+        "credit": "Placeholder image generated for tests",
+        "organization": "DendroQuiz test fixtures",
+        "license": "CC0 1.0 (test fixture)",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_name": "Fixture (not a real photo)",
+        "source_url": "",
+        "date_taken": "2026-01-01",
+        "acquired": "2026-12-01",
+        "status": "approved"
+      },
+      {
+        "id": "fx-012",
+        "file": "placeholder.svg",
+        "feature": "foliage",
+        "title": "Fixture placeholder",
+        "description": "Test fixture image, foliage.",
+        "author": "Test fixture",
+        "credit": "Placeholder image generated for tests",
+        "license": "CC0 1.0 (test fixture)",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_name": "Fixture (not a real photo)",
+        "source_url": "",
+        "date_taken": "2026-01-01",
+        "acquired": "2026-12-01",
+        "status": "approved"
+      }
+    ],
+    "twig": [
+      {
+        "id": "fx-013",
+        "file": "placeholder.svg",
+        "feature": "twig",
+        "title": "Fixture placeholder",
+        "description": "Test fixture image, twig.",
+        "author": "Test fixture",
+        "credit": "Placeholder image generated for tests",
+        "organization": "DendroQuiz test fixtures",
+        "license": "CC0 1.0 (test fixture)",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_name": "Fixture (not a real photo)",
+        "source_url": "",
+        "date_taken": "2026-01-01",
+        "acquired": "2026-12-01",
+        "status": "approved"
+      }
+    ]
+  },
+  "sp016": {
+    "bark": [
+      {
+        "id": "fx-014",
+        "file": "placeholder.svg",
+        "feature": "bark",
+        "title": "Fixture placeholder",
+        "description": "Test fixture image, bark.",
+        "author": "Test fixture",
+        "credit": "Placeholder image generated for tests",
+        "organization": "DendroQuiz test fixtures",
+        "license": "CC0 1.0 (test fixture)",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_name": "Fixture (not a real photo)",
+        "source_url": "",
+        "date_taken": "2026-01-01",
+        "acquired": "2026-12-01",
+        "status": "approved"
+      },
+      {
+        "id": "fx-015",
+        "file": "placeholder.svg",
+        "feature": "bark",
+        "title": "Fixture placeholder",
+        "description": "Test fixture image, bark.",
+        "author": "Test fixture",
+        "credit": "Placeholder image generated for tests",
+        "organization": "DendroQuiz test fixtures",
+        "license": "CC0 1.0 (test fixture)",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_name": "Fixture (not a real photo)",
+        "source_url": "",
+        "date_taken": "2026-01-01",
+        "acquired": "2026-12-01",
+        "status": "approved"
+      }
+    ]
+  },
+  "sp013": {
+    "bud": [
+      {
+        "id": "fx-016",
+        "file": "placeholder.svg",
+        "feature": "bud",
+        "title": "Fixture placeholder",
+        "description": "Test fixture image, bud.",
+        "author": "Test fixture",
+        "credit": "Placeholder image generated for tests",
+        "organization": "DendroQuiz test fixtures",
+        "license": "CC0 1.0 (test fixture)",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_name": "Fixture (not a real photo)",
+        "source_url": "",
+        "date_taken": "2026-01-01",
+        "acquired": "2026-12-01",
+        "status": "approved"
+      }
+    ]
+  },
+  "sp063": {
+    "flower": [
+      {
+        "id": "fx-017",
+        "file": "placeholder.svg",
+        "feature": "flower",
+        "title": "Fixture placeholder",
+        "description": "Test fixture image, flower.",
+        "author": "Test fixture",
+        "credit": "Placeholder image generated for tests",
+        "organization": "DendroQuiz test fixtures",
+        "license": "CC0 1.0 (test fixture)",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_name": "Fixture (not a real photo)",
+        "source_url": "",
+        "date_taken": "2026-01-01",
+        "acquired": "2026-12-01",
+        "status": "approved"
+      }
+    ]
+  }
+}

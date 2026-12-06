@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DendroQuiz grading tests</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif; max-width: 48rem; margin: 1rem auto; padding: 0 1rem; color: #1b1b1b; }
+  .PASS { color: #1e4d2b; }
+  .FAIL { color: #000; font-weight: 700; text-decoration: underline; }
+  li { margin: .2rem 0; }
+  code { font-size: .9em; }
+</style>
+</head>
+<body>
+<h1>Grading tests</h1>
+<p id="summary">Running...</p>
+<ol id="results"></ol>
+<script type="module">
+import { normalizeText, sciKey, sciTokens, editDistance, maxEditDistance } from '../js/normalize.js';
+import { gradeField, effectiveFields, candidatesFor, preferredFor, isGenusLevel } from '../js/grade.js';
+
+const FIELDS5 = ['common', 'family', 'genus', 'epithet', 'sci'];
+const yellowPoplar = { id: 't1', scientific_name: 'Liriodendron tulipifera', genus: 'Liriodendron', epithet: 'tulipifera',
+  common_names: ['yellow-poplar', 'tuliptree', 'tulip tree'], family: 'Magnoliaceae', family_alt: [], synonyms: [] };
+const silverMaple = { id: 't2', scientific_name: 'Acer saccharinum', genus: 'Acer', epithet: 'saccharinum',
+  common_names: ['silver maple', 'white maple'], family: 'Aceraceae', family_alt: ['Sapindaceae'], synonyms: ['Acer dasycarpum'] };
+const drummondii = { id: 't3', scientific_name: 'Acer rubrum var. drummondii', genus: 'Acer', epithet: 'rubrum', infraspecific: 'drummondii',
+  common_names: ['Drummond red maple'], family: 'Aceraceae', family_alt: ['Sapindaceae'], synonyms: [] };
+const redMaple = { id: 't4', scientific_name: 'Acer rubrum', genus: 'Acer', epithet: 'rubrum',
+  common_names: ['red maple'], family: 'Aceraceae', family_alt: [], synonyms: [] };
+const pawpaw = { id: 't5', scientific_name: 'Asimina triloba', genus: 'Asimina', epithet: 'triloba',
+  common_names: ['pawpaw'], family: 'Annonaceae', family_alt: [], synonyms: ['Porcelia triloba'] };
+const leyland = { id: 't6', scientific_name: 'Cupressocyparis X leylandii', genus: 'Cupressocyparis', epithet: 'leylandii',
+  common_names: ['Leyland cypress'], family: 'Cupressaceae', family_alt: [], synonyms: [] };
+const hypericum = { id: 't7', scientific_name: 'Hypericum spp.', genus: 'Hypericum', epithet: '', genus_level: true,
+  common_names: ['St. John’s-wort'], family: 'Clusiaceae', family_alt: ['Hypericaceae'], synonyms: [] };
+const devilsStick = { id: 't8', scientific_name: 'Aralia spinosa', genus: 'Aralia', epithet: 'spinosa',
+  common_names: ["devil's walking-stick"], family: 'Araliaceae', family_alt: [], synonyms: [] };
+
+const st = r => r.status;
+const cases = [
+  ['normalize: case and whitespace', () => normalizeText('  SUGAR   maple ') === 'sugar maple'],
+  ['normalize: hyphen becomes space', () => normalizeText('yellow-poplar') === 'yellow poplar'],
+  ['normalize: straight apostrophe removed', () => normalizeText("devil's walking-stick") === 'devils walking stick'],
+  ['normalize: curly apostrophe removed', () => normalizeText('devil’s walking-stick') === 'devils walking stick'],
+  ['normalize: diacritics stripped', () => normalizeText('Québec') === 'quebec'],
+  ['normalize: punctuation stripped', () => normalizeText('Ilex (opaca), Aiton.') === 'ilex opaca aiton'],
+  ['sciKey: var. removed', () => sciKey('Acer rubrum var. drummondii') === 'acer rubrum drummondii'],
+  ['sciKey: hybrid x removed', () => sciKey('Cupressocyparis × leylandii') === 'cupressocyparis leylandii'],
+  ['sciTokens: rank markers dropped', () => sciTokens('Acer rubrum var drummondii').length === 3],
+  ['editDistance: kitten/sitting = 3', () => editDistance('kitten', 'sitting') === 3],
+  ['editDistance: identical = 0', () => editDistance('maple', 'maple') === 0],
+  ['maxEditDistance: short=1, long=2', () => maxEditDistance(7) === 1 && maxEditDistance(8) === 2],
+  ['preferred common name is first listed', () => preferredFor('common', yellowPoplar) === 'yellow-poplar'],
+  ['common: preferred name exact', () => st(gradeField('common', 'yellow-poplar', yellowPoplar)) === 'exact'],
+  ['common: tulip tree accepted as alternate', () => {
+    const r = gradeField('common', 'tulip tree', yellowPoplar);
+    return r.correct && r.status === 'alternate' && r.preferred === 'yellow-poplar';
+  }],
+  ['common: case, spacing and hyphen ignored', () => gradeField('common', 'YELLOW   Poplar', yellowPoplar, { strict: true }).correct],
+  ['common: straight apostrophe matches', () => gradeField('common', "devils walking stick", devilsStick, { strict: true }).correct],
+  ['common: curly apostrophe matches', () => gradeField('common', 'devil’s walking-stick', devilsStick, { strict: true }).correct],
+  ['common: wrong species rejected', () => !gradeField('common', 'red maple', yellowPoplar).correct],
+  ['strict: typo rejected', () => !gradeField('common', 'yelow-poplar', yellowPoplar, { strict: true }).correct],
+  ['lenient: typo accepted as fuzzy with canonical spelling', () => {
+    const r = gradeField('common', 'yelow-poplar', yellowPoplar);
+    return r.correct && r.status === 'fuzzy' && r.display === 'yellow-poplar';
+  }],
+  ['lenient: edit distance 2 allowed for long word', () => st(gradeField('common', 'silver mapel', silverMaple)) === 'fuzzy'],
+  ['lenient: edit distance 2 rejected for short word', () => !gradeField('genus', 'Acre', silverMaple).correct],
+  ['lenient: edit distance 3 rejected', () => !gradeField('common', 'sugr meple x', silverMaple).correct],
+  ['family: preferred exact', () => st(gradeField('family', 'Aceraceae', silverMaple)) === 'exact'],
+  ['family: family_alt accepted as alternate', () => st(gradeField('family', 'Sapindaceae', silverMaple)) === 'alternate'],
+  ['genus: exact', () => st(gradeField('genus', 'Acer', silverMaple)) === 'exact'],
+  ['genus: synonym genus accepted', () => st(gradeField('genus', 'Porcelia', pawpaw)) === 'alternate'],
+  ['epithet: exact', () => st(gradeField('epithet', 'triloba', pawpaw)) === 'exact'],
+  ['epithet: synonym epithet accepted', () => st(gradeField('epithet', 'dasycarpum', silverMaple)) === 'alternate'],
+  ['sci: exact full name with var.', () => st(gradeField('sci', 'Acer rubrum var. drummondii', drummondii)) === 'exact'],
+  ['sci: var. typed without dot', () => st(gradeField('sci', 'Acer rubrum var drummondii', drummondii)) === 'exact'],
+  ['sci: var. optional, binomial accepted', () => {
+    const r = gradeField('sci', 'Acer rubrum', drummondii);
+    return r.correct && r.status === 'alternate';
+  }],
+  ['sci: wrong infraspecific rejected for binomial species', () => !gradeField('sci', 'Acer rubrum drummondii', redMaple).correct],
+  ['sci: synonym accepted as alternate', () => st(gradeField('sci', 'Acer dasycarpum', silverMaple)) === 'alternate'],
+  ['sci: hybrid x optional', () => st(gradeField('sci', 'Cupressocyparis leylandii', leyland)) === 'exact'],
+  ['sci: hybrid x typed as symbol', () => st(gradeField('sci', 'Cupressocyparis × leylandii', leyland)) === 'exact'],
+  ['sci: lenient misspelling of genus', () => st(gradeField('sci', 'Acer saccharinun', silverMaple)) === 'fuzzy'],
+  ['sci: strict misspelling rejected', () => !gradeField('sci', 'Acer saccharinun', silverMaple, { strict: true }).correct],
+  ['blank answer', () => st(gradeField('common', '   ', yellowPoplar)) === 'blank'],
+  ['effective fields: genus-level asks genus and common only', () =>
+    effectiveFields(FIELDS5, hypericum).join(',') === 'common,genus' && isGenusLevel(hypericum)],
+  ['effective fields: full species asks all five', () => effectiveFields(FIELDS5, silverMaple).length === 5],
+  ['candidates: common preferred flagged once', () => candidatesFor('common', yellowPoplar).filter(c => c.pref).length === 1],
+];
+
+const results = document.getElementById('results');
+let pass = 0;
+let fail = 0;
+for (const [name, fn] of cases) {
+  let ok = false;
+  let detail = '';
+  try {
+    ok = Boolean(fn());
+  } catch (err) {
+    detail = ` (threw: ${err.message})`;
+  }
+  if (ok) pass++; else fail++;
+  const li = document.createElement('li');
+  li.className = ok ? 'PASS' : 'FAIL';
+  li.textContent = `${ok ? 'PASS' : 'FAIL'}  ${name}${detail}`;
+  results.append(li);
+}
+const summary = document.getElementById('summary');
+summary.textContent = `${pass} passed, ${fail} failed, ${cases.length} cases total. ${fail ? 'FAILURES PRESENT.' : 'All passed.'}`;
+summary.className = fail ? 'FAIL' : 'PASS';
+console.log(summary.textContent);
+</script>
+</body>
+</html>

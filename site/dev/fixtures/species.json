@@ -1,0 +1,147 @@
+[
+  {
+    "id": "sp001",
+    "scientific_name": "Acer barbatum",
+    "genus": "Acer",
+    "epithet": "barbatum",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Florida maple",
+      "southern sugar maple"
+    ],
+    "family": "Aceraceae",
+    "family_alt": [
+      "Sapindaceae"
+    ],
+    "synonyms": [
+      "Acer floridanum"
+    ],
+    "in_course": "bold",
+    "symbols": ""
+  },
+  {
+    "id": "sp004",
+    "scientific_name": "Acer rubrum",
+    "genus": "Acer",
+    "epithet": "rubrum",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "red maple"
+    ],
+    "family": "Aceraceae",
+    "family_alt": [
+      "Sapindaceae"
+    ],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": ""
+  },
+  {
+    "id": "sp005",
+    "scientific_name": "Acer rubrum var. drummondii",
+    "genus": "Acer",
+    "epithet": "rubrum",
+    "infraspecific": "drummondii",
+    "genus_level": false,
+    "common_names": [
+      "Drummond red maple"
+    ],
+    "family": "Aceraceae",
+    "family_alt": [
+      "Sapindaceae"
+    ],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": ""
+  },
+  {
+    "id": "sp006",
+    "scientific_name": "Acer saccharinum",
+    "genus": "Acer",
+    "epithet": "saccharinum",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "silver maple"
+    ],
+    "family": "Aceraceae",
+    "family_alt": [
+      "Sapindaceae"
+    ],
+    "synonyms": [
+      "Acer dasycarpum"
+    ],
+    "in_course": "bold",
+    "symbols": ""
+  },
+  {
+    "id": "sp016",
+    "scientific_name": "Asimina triloba",
+    "genus": "Asimina",
+    "epithet": "triloba",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "pawpaw"
+    ],
+    "family": "Annonaceae",
+    "family_alt": [],
+    "synonyms": [
+      "Porcelia triloba"
+    ],
+    "in_course": "bold",
+    "symbols": ""
+  },
+  {
+    "id": "sp013",
+    "scientific_name": "Toxicodendron radicans",
+    "genus": "Toxicodendron",
+    "epithet": "radicans",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "poison-ivy"
+    ],
+    "family": "Anacardiaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": ""
+  },
+  {
+    "id": "sp025",
+    "scientific_name": "Ilex opaca",
+    "genus": "Ilex",
+    "epithet": "opaca",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "American holly"
+    ],
+    "family": "Aquifoliaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": ""
+  },
+  {
+    "id": "sp063",
+    "scientific_name": "Hypericum spp.",
+    "genus": "Hypericum",
+    "epithet": "",
+    "infraspecific": "",
+    "genus_level": true,
+    "common_names": [
+      "St. John's-wort"
+    ],
+    "family": "Clusiaceae",
+    "family_alt": [
+      "Hypericaceae"
+    ],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": ""
+  }
+]
