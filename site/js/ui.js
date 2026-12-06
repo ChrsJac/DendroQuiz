@@ -2,7 +2,7 @@
 import { FEATURES, FEATURE_LABELS, config } from './config.js';
 import { h } from './dom.js';
 import { FIELDS, FIELD_LABELS } from './grade.js';
-import { familyList, genusList, poolInfo, validate, summarize, textAllowed } from './quiz.js';
+import { familyList, genusList, poolInfo, validate, summarize, textAllowed, listToCsv, csvToList } from './quiz.js';
 import { createGallery } from './gallery.js';
 
 const POOLS = [
@@ -10,6 +10,7 @@ const POOLS = [
   ['everything', 'All species on the master list'],
   ['family', 'One family'],
   ['genus', 'One genus'],
+  ['custom', 'My own list'],
 ];
 const QTYPES = [['written', 'Written answers'], ['mc', 'Multiple choice (4 options per field)']];
 const ORDERS = [
@@ -78,6 +79,7 @@ export function renderConfigure(initial, data, progress, handlers) {
   } },
     PROMPTS.map(([v, l]) => h('option', { value: v, selected: v === s.prompt || undefined, text: l })));
   refs.promptWrap = h('div', { class: 'field' }, h('label', { for: 'prompt', text: 'I am given' }), refs.promptSel);
+  refs.listEditor = buildListEditor(() => s, data, ids => set({ customIds: ids }));
   refs.count = h('p', { class: 'note', 'aria-live': 'polite' });
   refs.msg = h('p', { class: 'msg-line', role: 'status' });
 
@@ -98,6 +100,7 @@ export function renderConfigure(initial, data, progress, handlers) {
         const key = POOLS[i][0];
         if (key === 'family') return h('div', {}, el, h('div', { class: 'pick' }, refs.family));
         if (key === 'genus') return h('div', {}, el, h('div', { class: 'pick' }, refs.genus));
+        if (key === 'custom') return h('div', {}, el, refs.listEditor);
         return el;
       }),
       refs.count),
@@ -153,6 +156,8 @@ export function renderConfigure(initial, data, progress, handlers) {
     refs.count.textContent = text;
     refs.family.disabled = s.pool !== 'family';
     refs.genus.disabled = s.pool !== 'genus';
+    refs.listEditor.hidden = s.pool !== 'custom';
+    refs.listEditor.sync();
     refs.feat.forEach(i => { i.disabled = s.textOnly; });
     refs.promptWrap.hidden = !s.textOnly;
     const allowed = s.textOnly ? textAllowed(s.prompt) : null;
@@ -177,6 +182,62 @@ export function renderConfigure(initial, data, progress, handlers) {
       h('p', { class: 'note', text: `Progress is stored only in this browser: ${Object.keys(progress).length} species recorded.` }),
       clear));
   refresh();
+  return wrap;
+}
+
+// Search + checkbox list, with CSV download and upload so a list can be reused.
+function buildListEditor(getS, data, onIds) {
+  const search = h('input', { type: 'search', id: 'list-search', placeholder: 'Search by common or scientific name', 'aria-label': 'Search species' });
+  const status = h('p', { class: 'note', role: 'status', 'aria-live': 'polite' });
+  const rows = data.species.map(sp => {
+    const box = h('input', { type: 'checkbox', id: `lp-${sp.id}`, value: sp.id });
+    const text = `${sp.scientific_name} ${(sp.common_names || []).join(' ')}`.toLowerCase();
+    const el = h('div', { class: 'choice' }, box,
+      h('label', { for: `lp-${sp.id}` }, h('i', { text: sp.scientific_name }), (sp.common_names || [])[0] ? ` (${sp.common_names[0]})` : ''));
+    return { sp, box, el, text };
+  });
+  const listBox = h('div', { class: 'list-pick', role: 'group', 'aria-label': 'Species' }, rows.map(r => r.el));
+  const checked = () => rows.filter(r => r.box.checked).map(r => r.sp.id);
+  const commit = () => onIds(checked());
+  let note = '';
+  rows.forEach(r => r.box.addEventListener('change', () => { note = ''; commit(); }));
+  const filter = () => {
+    const q = search.value.trim().toLowerCase();
+    rows.forEach(r => { r.el.hidden = Boolean(q) && !r.text.includes(q); });
+  };
+  search.addEventListener('input', filter);
+  const visible = () => rows.filter(r => !r.el.hidden);
+  const bulk = (rowsToSet, v) => { rowsToSet.forEach(r => { r.box.checked = v; }); commit(); };
+  const download = () => {
+    const blob = new Blob([listToCsv(checked(), data)], { type: 'text/csv' });
+    const a = h('a', { href: URL.createObjectURL(blob), download: 'dendroquiz-species-list.csv' });
+    document.body.append(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  };
+  const file = h('input', { type: 'file', accept: '.csv,.txt,text/csv,text/plain', hidden: true, 'aria-label': 'Upload a species list' });
+  file.addEventListener('change', async () => {
+    const f = file.files && file.files[0];
+    if (!f) return;
+    const { ids, unmatched } = csvToList(await f.text(), data);
+    rows.forEach(r => { r.box.checked = ids.includes(r.sp.id); });
+    note = `Loaded ${ids.length} species.` + (unmatched.length ? ` Not recognized: ${unmatched.slice(0, 8).join(', ')}${unmatched.length > 8 ? '…' : ''}.` : '');
+    commit();
+    file.value = '';
+  });
+  const wrap = h('div', { class: 'list-editor' },
+    search,
+    h('div', { class: 'row list-tools' },
+      h('button', { type: 'button', text: 'Select shown', onclick: () => bulk(visible(), true) }),
+      h('button', { type: 'button', text: 'Clear shown', onclick: () => bulk(visible(), false) }),
+      h('button', { type: 'button', text: 'Download list', onclick: download }),
+      h('button', { type: 'button', text: 'Upload list', onclick: () => file.click() }),
+      file),
+    listBox, status);
+  wrap.sync = () => {
+    const chosen = new Set(getS().customIds || []);
+    rows.forEach(r => { r.box.checked = chosen.has(r.sp.id); });
+    status.textContent = note || `${chosen.size} selected.`;
+  };
   return wrap;
 }
 

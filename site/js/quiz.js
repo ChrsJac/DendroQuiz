@@ -19,6 +19,7 @@ export function defaultSettings(data) {
     pool: 'bold',
     family: '',
     genus: '',
+    customIds: [],
     features: ['foliage', 'bark'],
     fields: [...FIELDS],
     qtype: 'written',
@@ -49,6 +50,10 @@ export function poolFor(settings, data) {
       return species.filter(s => s.family === settings.family);
     case 'genus':
       return species.filter(s => s.genus === settings.genus);
+    case 'custom': {
+      const ids = new Set(settings.customIds || []);
+      return species.filter(s => ids.has(s.id));
+    }
     default:
       return species.slice();
   }
@@ -71,6 +76,53 @@ export function galleryFor(s, features, data) {
     groups.push({ key: f.key, label: f.label, items: shuffle(unique).slice(0, MAX_PHOTOS_PER_FEATURE) });
   }
   return groups;
+}
+
+// Custom species lists: CSV with the master-list scientific name first. Matches names, accepted synonyms or ids.
+export function listToCsv(ids, data) {
+  const q = v => '"' + String(v ?? '').replace(/"/g, '""') + '"';
+  const chosen = new Set(ids);
+  const rows = data.species.filter(s => chosen.has(s.id))
+    .map(s => [q(s.scientific_name), q((s.common_names || [])[0] || '')].join(','));
+  return ['scientific_name,common_name', ...rows].join('\r\n') + '\r\n';
+}
+
+function csvCells(line) {
+  const out = [];
+  let cur = '', inQ = false;
+  for (let i = 0; i < line.length; i++) {
+    const c = line[i];
+    if (inQ) {
+      if (c === '"' && line[i + 1] === '"') { cur += '"'; i++; }
+      else if (c === '"') inQ = false;
+      else cur += c;
+    } else if (c === '"') inQ = true;
+    else if (c === ',' || c === '\t') { out.push(cur); cur = ''; }
+    else cur += c;
+  }
+  out.push(cur);
+  return out.map(x => x.trim());
+}
+
+export function csvToList(text, data) {
+  const index = new Map();
+  const add = (k, id) => { k = String(k || '').trim().toLowerCase(); if (k && !index.has(k)) index.set(k, id); };
+  for (const s of data.species) add(s.scientific_name, s.id);
+  for (const s of data.species) {
+    add(s.id, s.id);
+    for (const syn of s.synonyms || []) add(typeof syn === 'string' ? syn : syn.name, s.id);
+  }
+  const ids = new Set();
+  const unmatched = [];
+  const lines = String(text).replace(/^\uFEFF/, '').split(/\r?\n/).filter(l => l.trim());
+  lines.forEach((line, i) => {
+    const cells = csvCells(line);
+    if (i === 0 && /^scientific[_ ]?name$/i.test(cells[0])) return;
+    const hit = cells.map(c => index.get(c.toLowerCase())).find(Boolean);
+    if (hit) ids.add(hit);
+    else if (cells[0]) unmatched.push(cells[0]);
+  });
+  return { ids: [...ids], unmatched };
 }
 
 export function poolInfo(settings, data) {
@@ -101,7 +153,7 @@ export function validate(settings, data) {
   }
   if (settings.length === 'custom' && !(Number(settings.customLength) >= 1)) return 'Enter a session length of 1 or more.';
   const info = poolInfo(settings, data);
-  if (!info.poolSize) return 'No species in this pool.';
+  if (!info.poolSize) return settings.pool === 'custom' ? 'Your list is empty. Tick species or upload a list.' : 'No species in this pool.';
   if (!settings.textOnly && info.skippable === info.poolSize) {
     return 'None of the species in this pool has photos for the chosen features. Try other features or Text only.';
   }

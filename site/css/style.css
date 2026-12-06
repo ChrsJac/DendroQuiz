@@ -162,3 +162,11 @@ th, td { text-align: left; border-bottom: 1px solid var(--rule); padding: .4rem 
   .q-body .gallery { margin-top: .75rem; }
   .q-body .gallery-img { max-height: calc(100vh - 14rem); }
 }
+
+/* Custom species list */
+.list-editor { margin: .4rem 0 .6rem 1.6rem; max-width: 34rem; }
+.list-editor input[type="search"] { width: 100%; }
+.list-tools { display: flex; flex-wrap: wrap; gap: .4rem; margin: .5rem 0; }
+.list-pick { max-height: 18rem; overflow-y: auto; border: 1px solid var(--rule); padding: .4rem .6rem; }
+.list-pick .choice[hidden], .list-editor[hidden] { display: none; }
+.list-pick .choice { display: flex; }
