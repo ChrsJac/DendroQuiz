@@ -153,3 +153,12 @@ th, td { text-align: left; border-bottom: 1px solid var(--rule); padding: .4rem 
   .species-grid { grid-template-columns: repeat(4, 1fr); }
   .photo-grid { grid-template-columns: 1fr 1fr; }
 }
+
+/* Quiz question: photo left, answers right on desktop */
+@media (min-width: 60rem) {
+  body:has(.q-body) .wrap { max-width: 76rem; }
+  .q-body { display: grid; grid-template-columns: minmax(0, 3fr) minmax(18rem, 2fr); gap: 2rem; align-items: start; }
+  .q-side { position: sticky; top: 1rem; padding-top: .75rem; }
+  .q-body .gallery { margin-top: .75rem; }
+  .q-body .gallery-img { max-height: calc(100vh - 14rem); }
+}

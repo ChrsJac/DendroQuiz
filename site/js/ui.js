@@ -243,7 +243,7 @@ export function renderQuestion(view) {
     q.fields.map(f => answerField(f, answers[f.field], graded)),
     graded ? null : h('div', { class: 'row' }, h('button', { type: 'submit', class: 'primary', text: 'Check answer' })));
 
-  const children = [top, media, form];
+  const side = [form];
 
   if (graded) {
     const feedback = h('section', { class: 'feedback', 'aria-label': 'Feedback' },
@@ -253,15 +253,15 @@ export function renderQuestion(view) {
         h('span', { class: 'fb-status', text: (STATUS_TEXT[r.status] || STATUS_TEXT.incorrect)(r) }),
         h('span', { class: 'fb-given', text: r.given ? `Your answer: ${r.given}` : 'Your answer: (none)' }),
         h('span', { class: 'fb-pref', text: `Preferred: ${r.preferred}` }))));
-    children.push(feedback);
+    side.push(feedback);
 
     if (q.gallery.length) {
-      children.push(h('p', {}, h('a', { href: `#gallery/${q.species.id}`, target: '_blank', rel: 'noopener', text: 'All photos of this species' })));
+      side.push(h('p', {}, h('a', { href: `#gallery/${q.species.id}`, target: '_blank', rel: 'noopener', text: 'All photos of this species' })));
     }
-    children.push(h('div', { class: 'row' },
+    side.push(h('div', { class: 'row' },
       h('button', { type: 'button', class: 'primary', text: number < total ? 'Next question' : 'See summary', onclick: onNext })));
   }
-  return h('div', { class: 'question' }, children);
+  return h('div', { class: 'question' }, top, h('div', { class: 'q-body' }, media, h('div', { class: 'q-side' }, side)));
 }
 
 export function renderSummary(session, handlers) {
