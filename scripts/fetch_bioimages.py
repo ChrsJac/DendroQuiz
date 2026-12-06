@@ -67,7 +67,7 @@ BIO = ROOT / "data" / "photos" / "bioimages"
 IMG_DIR = BIO / "images"
 MANIFEST = BIO / "manifest_bioimages.jsonl"
 REPORT = ROOT / "data" / "reports" / "bioimages_fetch.md"
-SPECIES = ROOT / "site" / "data" / "species.json"
+SPECIES = ROOT / "docs" / "data" / "species.json"
 REF_MANIFEST = ROOT / "data" / "photos" / "candidates" / "manifest.jsonl"
 
 RAW = "https://raw.githubusercontent.com/baskaufs/Bioimages/master/"

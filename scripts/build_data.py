@@ -2,8 +2,8 @@
 """Merge the master species list with the fall 2026 lab schedule.
 
 Writes:
-  site/data/species.json      one record per species
-  site/data/labs.json         one record per lab
+  docs/data/species.json      one record per species
+  docs/data/labs.json         one record per lab
   data/reports/lab_match.md   counts and review lists
 
 Run:  python -I scripts/build_data.py
@@ -17,7 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 MASTER_CSV = ROOT / "data" / "species" / "course_list.csv"
 LAB_CSV = ROOT / "data" / "courses" / "fall2026_lab_schedule.csv"
-OUT_SPECIES = ROOT / "site" / "data" / "species.json"
+OUT_SPECIES = ROOT / "docs" / "data" / "species.json"
 OUT_LABS = ROOT / "data" / "courses" / "labs.json"
 OUT_REPORT = ROOT / "data" / "reports" / "lab_match.md"
 

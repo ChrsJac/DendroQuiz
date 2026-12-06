@@ -21,7 +21,7 @@ ROOT = Path(__file__).resolve().parent.parent
 MANIFEST = ROOT / "data" / "photos" / "candidates" / "manifest.jsonl"
 CANDIDATES = ROOT / "data" / "photos" / "candidates"
 REVIEW = ROOT / "data" / "photos" / "review.json"
-SPECIES = ROOT / "site" / "data" / "species.json"
+SPECIES = ROOT / "docs" / "data" / "species.json"
 
 FEATURE_CHOICES = ["foliage", "bark", "twig", "bud", "flower", "fruit", "form"]
 ALL_FEATURES = FEATURE_CHOICES + ["unclassified"]

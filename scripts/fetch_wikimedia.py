@@ -3,7 +3,7 @@
 
 Examples
   python -I scripts/fetch_wikimedia.py --species "Quercus alba" --max-per-feature 3 --download
-  python -I scripts/fetch_wikimedia.py --from-json site/data/species.json --ids sp001,sp002
+  python -I scripts/fetch_wikimedia.py --from-json docs/data/species.json --ids sp001,sp002
 
 Outputs
   data/photos/cache/                      raw Action API JSON (reruns make no network calls)

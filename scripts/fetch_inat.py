@@ -32,7 +32,7 @@ import requests
 from PIL import Image, ImageOps
 
 ROOT = Path(__file__).resolve().parent.parent
-SPECIES_JSON = ROOT / "site" / "data" / "species.json"
+SPECIES_JSON = ROOT / "docs" / "data" / "species.json"
 INAT = ROOT / "data" / "photos" / "inat"
 CACHE = INAT / "cache"
 IMAGES = INAT / "images"
@@ -338,7 +338,7 @@ def build_report(species):
         "",
         f"Generated {today} by `scripts/fetch_inat.py`. Research-grade observations, licences CC0, CC BY, CC BY-SA only.",
         "",
-        f"- Species in site/data/species.json: {len(species)} ({sum(1 for s in species if s['in_course'] != 'listed')} non-'listed' processed first)",
+        f"- Species in docs/data/species.json: {len(species)} ({sum(1 for s in species if s['in_course'] != 'listed')} non-'listed' processed first)",
         f"- Species with at least one photo: {sum(1 for _, c, _ in lines if c)}",
         f"- Total images: {total_images}",
         f"- Total image disk size: {total_bytes / 1_048_576:.1f} MB ({total_bytes:,} bytes)",

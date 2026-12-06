@@ -14,7 +14,7 @@ ap.add_argument('--out', default='sheets')
 ap.add_argument('--unchecked', action='store_true', help='only photos with no first-pass label yet (does not rewrite all_candidates.jsonl)')
 args = ap.parse_args()
 
-species = json.load(open('site/data/species.json'))
+species = json.load(open('docs/data/species.json'))
 by_name = {s['scientific_name']: s for s in species}
 for s in species:
     for syn in s.get('synonyms', []):

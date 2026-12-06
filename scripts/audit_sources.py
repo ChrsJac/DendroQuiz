@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Read-only licence-clean photo coverage audit. Counts only, downloads no images.
 
-For every species in site/data/species.json:
+For every species in docs/data/species.json:
   * iNaturalist observations count (research grade, CC0/CC BY/CC BY-SA photos),
     via /v1/observations with per_page=0 and total_results.
   * Wikimedia Commons search hits (NOT licence-filtered) via list=search, srnamespace=6.
@@ -24,7 +24,7 @@ from pathlib import Path
 import requests
 
 ROOT = Path(__file__).resolve().parents[1]
-SPECIES = ROOT / "site" / "data" / "species.json"
+SPECIES = ROOT / "docs" / "data" / "species.json"
 CACHE = ROOT / "data" / "photos" / "audit_cache"
 REPORTS = ROOT / "data" / "reports"
 OUT_CSV = REPORTS / "source_coverage.csv"

@@ -3,8 +3,8 @@
 
 Reads data/photos/candidates/manifest.jsonl and data/photos/review.json.
 Takes candidates with decision 'approved', an allowed licence and a
-non-empty author. Writes site/images/<photo_id>.webp (max 1200 px long
-edge, WebP q80, no EXIF or other metadata) and site/data/photos.json.
+non-empty author. Writes docs/images/<photo_id>.webp (max 1200 px long
+edge, WebP q80, no EXIF or other metadata) and docs/data/photos.json.
 
 Usage: python scripts/build_photos.py [--force]
   --force  re-encode images that already exist
@@ -26,9 +26,9 @@ ROOT = Path(__file__).resolve().parent.parent
 MANIFEST = ROOT / "data" / "photos" / "all_candidates.jsonl"
 CANDIDATES = ROOT / "data" / "photos" / "candidates"
 REVIEW = ROOT / "data" / "photos" / "review.json"
-SPECIES = ROOT / "site" / "data" / "species.json"
-IMAGES = ROOT / "site" / "images"
-OUT_JSON = ROOT / "site" / "data" / "photos.json"
+SPECIES = ROOT / "docs" / "data" / "species.json"
+IMAGES = ROOT / "docs" / "images"
+OUT_JSON = ROOT / "docs" / "data" / "photos.json"
 
 FEATURES = {"foliage", "bark", "twig", "bud", "flower", "fruit", "form", "unclassified"}
 MAX_EDGE = 1200
@@ -214,7 +214,7 @@ def main():
     size = dir_bytes(IMAGES)
     print("site/images total: %.1f MB" % (size / 1048576))
     if size > SIZE_WARN_BYTES:
-        print("WARNING: site/images is over 400 MB (%.1f MB)." % (size / 1048576))
+        print("WARNING: docs/images is over 400 MB (%.1f MB)." % (size / 1048576))
 
 
 if __name__ == "__main__":
