@@ -134,9 +134,9 @@ export function poolInfo(settings, data) {
 }
 
 // Text-only quiz: you are given one name and answer the other. Family can be added either way.
-// Given a common name: the scientific name. Given a scientific name: the common name.
+// Given a common name: genus and/or epithet. Given a scientific name: the common name.
 export function textAllowed(given) {
-  return given === 'sci' ? ['common', 'family'] : ['family', 'sci'];
+  return given === 'sci' ? ['common', 'family'] : ['family', 'genus', 'epithet'];
 }
 
 // Returns an error message, or '' when the settings can start a session.
@@ -147,8 +147,8 @@ export function validate(settings, data) {
   if (settings.textOnly) {
     const picked = settings.fields.filter(f => textAllowed(settings.prompt).includes(f));
     if (settings.prompt === 'sci' && !picked.includes('common')) return 'Given a scientific name, you answer with the common name. Tick Common name.';
-    if (settings.prompt === 'common' && !picked.includes('sci')) {
-      return 'Given a common name, you answer with the scientific name. Tick Scientific name.';
+    if (settings.prompt === 'common' && !picked.some(f => f === 'genus' || f === 'epithet')) {
+      return 'Given a common name, tick Genus or Specific epithet.';
     }
   }
   if (settings.length === 'custom' && !(Number(settings.customLength) >= 1)) return 'Enter a session length of 1 or more.';
@@ -223,7 +223,7 @@ function buildQuestion(s, gallery, settings, data, pool) {
     const text = p === 'sci' ? s.scientific_name : (preferredFor('common', s) || s.scientific_name);
     prompt = { label: p === 'sci' ? 'Scientific name' : 'Common name', text };
     fields = fields.filter(f => textAllowed(p).includes(f));
-    if (!fields.length) fields = p === 'sci' ? ['common'] : ['sci'];
+    if (!fields.length) fields = p === 'sci' ? ['common'] : ['genus', 'epithet'];
   }
   return {
     species: s,

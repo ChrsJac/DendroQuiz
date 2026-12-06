@@ -156,7 +156,7 @@ th, td { text-align: left; border-bottom: 1px solid var(--rule); padding: .4rem 
 
 /* Quiz question: photo left, answers right on desktop */
 @media (min-width: 60rem) {
-  body:has(.q-body) .wrap { max-width: 76rem; }
+  body:has(.q-body) .wrap { max-width: 90rem; padding-left: 2rem; padding-right: 2rem; }
   .q-body { display: grid; grid-template-columns: minmax(0, 3fr) minmax(18rem, 2fr); gap: 2rem; align-items: start; }
   .q-side { position: sticky; top: 1rem; padding-top: .75rem; }
   .q-body .gallery { margin-top: .75rem; }
@@ -172,8 +172,8 @@ th, td { text-align: left; border-bottom: 1px solid var(--rule); padding: .4rem 
 .list-pick .choice { display: flex; }
 
 /* Home page */
-body:has(.home-grid) .wrap { max-width: 76rem; }
-.home-grid { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 1.5rem; margin-top: .25rem; height: clamp(26rem, calc(100vh - 7.5rem), 46rem); }
+body:has(.home-grid) .wrap { max-width: 100rem; padding-left: 2rem; padding-right: 2rem; }
+.home-grid { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 1.5rem; margin-top: .25rem; height: clamp(26rem, calc(100vh - 7.5rem), 60rem); }
 .side { display: flex; flex-direction: column; gap: 1.25rem; min-height: 0; }
 .btns { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; }
 .btn { display: block; text-align: center; padding: .8rem .5rem; background: var(--ink); color: #fff !important; border: 2px solid var(--ink); text-decoration: none; font-weight: 600; }

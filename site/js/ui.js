@@ -74,7 +74,7 @@ export function renderConfigure(initial, data, progress, handlers) {
     const p = e.target.value;
     const f = new Set(s.fields);
     if (p === 'sci') f.add('common');
-    else f.add('sci');
+    else if (![...f].some(x => x === 'genus' || x === 'epithet')) { f.add('genus'); f.add('epithet'); }
     set({ prompt: p, fields: [...f] });
   } },
     PROMPTS.map(([v, l]) => h('option', { value: v, selected: v === s.prompt || undefined, text: l })));
@@ -115,7 +115,7 @@ export function renderConfigure(initial, data, progress, handlers) {
     h('div', { class: 'cfg', role: 'group', 'aria-labelledby': 'cfg-4' },
       h('h3', { id: 'cfg-4', text: 'Answer with' }),
       checks('field', FIELDS.map(f => [f, FIELD_LABELS[f]]), 'fields', refs.fields, onField),
-      h('p', { class: 'note', text: 'Genus-level species (spp.) ask for the genus.' })),
+      h('p', { class: 'note', text: 'Genus-level species (spp.) ask only genus and common name.' })),
     h('div', { class: 'cfg', role: 'group', 'aria-labelledby': 'cfg-5' },
       h('h3', { id: 'cfg-5', text: 'Question type' }),
       radios('qtype', QTYPES, 'qtype', refs.qtype)),

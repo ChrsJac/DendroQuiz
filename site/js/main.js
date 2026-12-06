@@ -126,8 +126,8 @@ async function init() {
   try { state.heroIds = (await (await fetch('data/hero.json')).json()).ids || []; } catch { state.heroIds = []; }
   state.progress = loadProgress();
   state.settings = { ...defaultSettings(state.data), ...loadSettings() };
-  // Older saved settings listed genus and epithet separately; they are now part of the scientific name.
-  state.settings.fields = [...new Set(state.settings.fields.map(f => (f === 'genus' || f === 'epithet' ? 'sci' : f)))];
+  // Older saved settings could hold the full scientific name; quizzes now ask genus and epithet.
+  state.settings.fields = [...new Set(state.settings.fields.flatMap(f => (f === 'sci' ? ['genus', 'epithet'] : [f])))];
   if (state.data.fixtures) {
     document.body.dataset.fixtures = 'true';
   }
