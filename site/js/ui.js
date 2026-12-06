@@ -1,7 +1,7 @@
 // Rendering. All text goes in through h() (textContent), so data never becomes markup.
 import { FEATURES, FEATURE_LABELS, config } from './config.js';
 import { h } from './dom.js';
-import { FIELDS, FIELD_LABELS } from './grade.js';
+import { FIELDS, FIELD_LABELS, candidatesFor } from './grade.js';
 import { familyList, genusList, poolInfo, validate, summarize, textAllowed, listToCsv, csvToList } from './quiz.js';
 import { createGallery } from './gallery.js';
 
@@ -175,7 +175,6 @@ export function renderConfigure(initial, data, progress, handlers) {
 
   const wrap = h('div', {},
     heading('Quiz setup'),
-    h('p', { class: 'note', text: 'Settings are saved in this browser only.' }),
     form,
     h('section', { class: 'mydata' },
       h('h3', { text: 'My data' }),
@@ -269,6 +268,18 @@ const STATUS_TEXT = {
   blank: () => 'No answer.',
 };
 
+// Correct answer(s). Common names: every name. Other fields: the answer, then any justifiable alternates.
+function answerLines(field, species) {
+  const seen = new Set();
+  const uniq = list => list.filter(x => { const k = x.toLowerCase(); if (seen.has(k)) return false; seen.add(k); return true; });
+  const cands = candidatesFor(field, species).filter(c => !c.optional);
+  const names = uniq(field === 'common' ? cands.map(c => c.display) : cands.filter(c => c.pref).map(c => c.display));
+  const alts = field === 'common' ? [] : uniq(cands.filter(c => !c.pref).map(c => c.display));
+  const lines = [h('span', { class: 'fb-pref', text: `${field === 'common' && names.length > 1 ? 'Common names' : 'Answer'}: ${names.join('; ')}` })];
+  if (alts.length) lines.push(h('span', { class: 'fb-pref', text: `Alternate: ${alts.join('; ')}` }));
+  return lines;
+}
+
 export function renderQuestion(view) {
   const { question: q, number, total, current, onSubmit, onNext, onEnd } = view;
   const graded = current ? current.graded : null;
@@ -313,7 +324,7 @@ export function renderQuestion(view) {
         h('span', { class: 'fb-field', text: FIELD_LABELS[r.field] }),
         h('span', { class: 'fb-status', text: (STATUS_TEXT[r.status] || STATUS_TEXT.incorrect)(r) }),
         h('span', { class: 'fb-given', text: r.given ? `Your answer: ${r.given}` : 'Your answer: (none)' }),
-        h('span', { class: 'fb-pref', text: `Preferred: ${r.preferred}` }))));
+        answerLines(r.field, q.species))));
     side.push(feedback);
 
     if (q.gallery.length) {
