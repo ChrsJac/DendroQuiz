@@ -1,7 +1,7 @@
-data/
+/data/
 OPUS_DIRECTIVE.md
 DECISIONS.md
 CHECKLIST.md
-docs/
+/docs/
 .DS_Store
 __pycache__/

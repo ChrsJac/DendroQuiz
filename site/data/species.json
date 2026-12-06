@@ -1,0 +1,4867 @@
+[
+  {
+    "id": "sp001",
+    "scientific_name": "Acer barbatum",
+    "genus": "Acer",
+    "epithet": "barbatum",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Florida maple",
+      "southern sugar maple"
+    ],
+    "family": "Aceraceae",
+    "family_alt": [
+      "Sapindaceae"
+    ],
+    "synonyms": [
+      "Acer floridanum"
+    ],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp002",
+    "scientific_name": "Acer leucoderme",
+    "genus": "Acer",
+    "epithet": "leucoderme",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "chalk maple",
+      "white-bark maple"
+    ],
+    "family": "Aceraceae",
+    "family_alt": [
+      "Sapindaceae"
+    ],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp003",
+    "scientific_name": "Acer negundo",
+    "genus": "Acer",
+    "epithet": "negundo",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "boxelder"
+    ],
+    "family": "Aceraceae",
+    "family_alt": [
+      "Sapindaceae"
+    ],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp004",
+    "scientific_name": "Acer rubrum",
+    "genus": "Acer",
+    "epithet": "rubrum",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "red maple"
+    ],
+    "family": "Aceraceae",
+    "family_alt": [
+      "Sapindaceae"
+    ],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp005",
+    "scientific_name": "Acer rubrum var. drummondii",
+    "genus": "Acer",
+    "epithet": "rubrum",
+    "infraspecific": "var. drummondii",
+    "genus_level": false,
+    "common_names": [
+      "Drummond red maple"
+    ],
+    "family": "Aceraceae",
+    "family_alt": [
+      "Sapindaceae"
+    ],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp006",
+    "scientific_name": "Acer saccharinum",
+    "genus": "Acer",
+    "epithet": "saccharinum",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "silver maple"
+    ],
+    "family": "Aceraceae",
+    "family_alt": [
+      "Sapindaceae"
+    ],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp007",
+    "scientific_name": "Acer saccharum",
+    "genus": "Acer",
+    "epithet": "saccharum",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "sugar maple"
+    ],
+    "family": "Aceraceae",
+    "family_alt": [
+      "Sapindaceae"
+    ],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp008",
+    "scientific_name": "Yucca filamentosa",
+    "genus": "Yucca",
+    "epithet": "filamentosa",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "yucca",
+      "beargrass"
+    ],
+    "family": "Agavaceae",
+    "family_alt": [
+      "Asparagaceae"
+    ],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp009",
+    "scientific_name": "Rhus aromatica",
+    "genus": "Rhus",
+    "epithet": "aromatica",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "fragrant sumac"
+    ],
+    "family": "Anacardiaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp010",
+    "scientific_name": "Rhus copallinum",
+    "genus": "Rhus",
+    "epithet": "copallinum",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "winged sumac",
+      "shining sumac"
+    ],
+    "family": "Anacardiaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp011",
+    "scientific_name": "Rhus glabra",
+    "genus": "Rhus",
+    "epithet": "glabra",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "smooth sumac"
+    ],
+    "family": "Anacardiaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp012",
+    "scientific_name": "Rhus typhina",
+    "genus": "Rhus",
+    "epithet": "typhina",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "staghorn sumac"
+    ],
+    "family": "Anacardiaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp013",
+    "scientific_name": "Toxicodendron radicans",
+    "genus": "Toxicodendron",
+    "epithet": "radicans",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "poison-ivy",
+      "poison ivy"
+    ],
+    "family": "Anacardiaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "taught",
+    "symbols": []
+  },
+  {
+    "id": "sp014",
+    "scientific_name": "Toxicodendron vernix",
+    "genus": "Toxicodendron",
+    "epithet": "vernix",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "poison-sumac"
+    ],
+    "family": "Anacardiaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp015",
+    "scientific_name": "Asimina parviflora",
+    "genus": "Asimina",
+    "epithet": "parviflora",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "dwarf pawpaw"
+    ],
+    "family": "Annonaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp016",
+    "scientific_name": "Asimina triloba",
+    "genus": "Asimina",
+    "epithet": "triloba",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "pawpaw"
+    ],
+    "family": "Annonaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp017",
+    "scientific_name": "Ilex ambigua",
+    "genus": "Ilex",
+    "epithet": "ambigua",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Carolina holly"
+    ],
+    "family": "Aquifoliaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp018",
+    "scientific_name": "Ilex amelanchier",
+    "genus": "Ilex",
+    "epithet": "amelanchier",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "sarvis holly"
+    ],
+    "family": "Aquifoliaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp019",
+    "scientific_name": "Ilex cassine",
+    "genus": "Ilex",
+    "epithet": "cassine",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "dahoon"
+    ],
+    "family": "Aquifoliaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp020",
+    "scientific_name": "Ilex coriacea",
+    "genus": "Ilex",
+    "epithet": "coriacea",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "large gallberry"
+    ],
+    "family": "Aquifoliaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp021",
+    "scientific_name": "Ilex decidua",
+    "genus": "Ilex",
+    "epithet": "decidua",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "deciduous holly",
+      "possum-haw"
+    ],
+    "family": "Aquifoliaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp022",
+    "scientific_name": "Ilex glabra",
+    "genus": "Ilex",
+    "epithet": "glabra",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "gallberry"
+    ],
+    "family": "Aquifoliaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp023",
+    "scientific_name": "Ilex longipes",
+    "genus": "Ilex",
+    "epithet": "longipes",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Georgia holly"
+    ],
+    "family": "Aquifoliaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp024",
+    "scientific_name": "Ilex myrtifolia",
+    "genus": "Ilex",
+    "epithet": "myrtifolia",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "myrtle-leaved holly"
+    ],
+    "family": "Aquifoliaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp025",
+    "scientific_name": "Ilex opaca",
+    "genus": "Ilex",
+    "epithet": "opaca",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "American holly"
+    ],
+    "family": "Aquifoliaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp026",
+    "scientific_name": "Ilex verticillata",
+    "genus": "Ilex",
+    "epithet": "verticillata",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "winterberry"
+    ],
+    "family": "Aquifoliaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp027",
+    "scientific_name": "Ilex vomitoria",
+    "genus": "Ilex",
+    "epithet": "vomitoria",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "yaupon"
+    ],
+    "family": "Aquifoliaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp028",
+    "scientific_name": "Aralia spinosa",
+    "genus": "Aralia",
+    "epithet": "spinosa",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "devil's walking-stick",
+      "devil's walkingstick"
+    ],
+    "family": "Araliaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "taught",
+    "symbols": []
+  },
+  {
+    "id": "sp029",
+    "scientific_name": "Rhapidophyllum hystrix",
+    "genus": "Rhapidophyllum",
+    "epithet": "hystrix",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "needle palm"
+    ],
+    "family": "Arecaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp030",
+    "scientific_name": "Sabal minor",
+    "genus": "Sabal",
+    "epithet": "minor",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "dwarf palmetto"
+    ],
+    "family": "Arecaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "taught",
+    "symbols": []
+  },
+  {
+    "id": "sp031",
+    "scientific_name": "Serenoa repens",
+    "genus": "Serenoa",
+    "epithet": "repens",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "saw palmetto"
+    ],
+    "family": "Arecaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp032",
+    "scientific_name": "Baccharis halimifolia",
+    "genus": "Baccharis",
+    "epithet": "halimifolia",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "eastern baccharis"
+    ],
+    "family": "Asteraceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp033",
+    "scientific_name": "Mahonia bealei",
+    "genus": "Mahonia",
+    "epithet": "bealei",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "leatherleaf mahonia",
+      "Oregon grape"
+    ],
+    "family": "Berberidaceae",
+    "family_alt": [],
+    "synonyms": [
+      "Berberis bealei"
+    ],
+    "in_course": "bold",
+    "symbols": [
+      "*"
+    ]
+  },
+  {
+    "id": "sp034",
+    "scientific_name": "Nandina domestica",
+    "genus": "Nandina",
+    "epithet": "domestica",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "nandina",
+      "sacred bamboo"
+    ],
+    "family": "Berberidaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": [
+      "*"
+    ]
+  },
+  {
+    "id": "sp035",
+    "scientific_name": "Alnus serrulata",
+    "genus": "Alnus",
+    "epithet": "serrulata",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "hazel alder"
+    ],
+    "family": "Betulaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp036",
+    "scientific_name": "Betula lenta",
+    "genus": "Betula",
+    "epithet": "lenta",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "black birch",
+      "sweet birch"
+    ],
+    "family": "Betulaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp037",
+    "scientific_name": "Betula nigra",
+    "genus": "Betula",
+    "epithet": "nigra",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "river birch",
+      "red birch"
+    ],
+    "family": "Betulaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp038",
+    "scientific_name": "Carpinus caroliniana",
+    "genus": "Carpinus",
+    "epithet": "caroliniana",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "American hornbeam",
+      "blue beech",
+      "musclewood"
+    ],
+    "family": "Betulaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp039",
+    "scientific_name": "Corylus americana",
+    "genus": "Corylus",
+    "epithet": "americana",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "American hazelnut"
+    ],
+    "family": "Betulaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "taught",
+    "symbols": []
+  },
+  {
+    "id": "sp040",
+    "scientific_name": "Ostrya virginiana",
+    "genus": "Ostrya",
+    "epithet": "virginiana",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "eastern hop-hornbeam",
+      "ironwood",
+      "eastern hophornbeam"
+    ],
+    "family": "Betulaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp041",
+    "scientific_name": "Bignonia capreolata",
+    "genus": "Bignonia",
+    "epithet": "capreolata",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "crossvine"
+    ],
+    "family": "Bignoniaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp042",
+    "scientific_name": "Campsis radicans",
+    "genus": "Campsis",
+    "epithet": "radicans",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "trumpet-creeper",
+      "trumpet creeper"
+    ],
+    "family": "Bignoniaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp043",
+    "scientific_name": "Catalpa bignonioides",
+    "genus": "Catalpa",
+    "epithet": "bignonioides",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "southern catalpa",
+      "common catalpa"
+    ],
+    "family": "Bignoniaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp044",
+    "scientific_name": "Catalpa speciosa",
+    "genus": "Catalpa",
+    "epithet": "speciosa",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "northern catalpa"
+    ],
+    "family": "Bignoniaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp045",
+    "scientific_name": "Cercis canadensis",
+    "genus": "Cercis",
+    "epithet": "canadensis",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "eastern redbud"
+    ],
+    "family": "Caesalpiniaceae",
+    "family_alt": [
+      "Fabaceae"
+    ],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp046",
+    "scientific_name": "Gleditsia aquatica",
+    "genus": "Gleditsia",
+    "epithet": "aquatica",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "waterlocust"
+    ],
+    "family": "Caesalpiniaceae",
+    "family_alt": [
+      "Fabaceae"
+    ],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp047",
+    "scientific_name": "Gleditsia triacanthos",
+    "genus": "Gleditsia",
+    "epithet": "triacanthos",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "honeylocust",
+      "honey locust"
+    ],
+    "family": "Caesalpiniaceae",
+    "family_alt": [
+      "Fabaceae"
+    ],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp048",
+    "scientific_name": "Gymnocladus dioica",
+    "genus": "Gymnocladus",
+    "epithet": "dioica",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Kentucky coffeetree"
+    ],
+    "family": "Caesalpiniaceae",
+    "family_alt": [
+      "Fabaceae"
+    ],
+    "synonyms": [
+      "Gymnocladus dioicus"
+    ],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp049",
+    "scientific_name": "Calycanthus floridus",
+    "genus": "Calycanthus",
+    "epithet": "floridus",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "sweetshrub",
+      "Carolina allspice"
+    ],
+    "family": "Calycanthaceae",
+    "family_alt": [
+      "Acanthaceae"
+    ],
+    "synonyms": [],
+    "in_course": "taught",
+    "symbols": []
+  },
+  {
+    "id": "sp050",
+    "scientific_name": "Lonicera japonica",
+    "genus": "Lonicera",
+    "epithet": "japonica",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Japanese honeysuckle"
+    ],
+    "family": "Caprifoliaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": [
+      "*",
+      "@"
+    ]
+  },
+  {
+    "id": "sp051",
+    "scientific_name": "Lonicera maackii",
+    "genus": "Lonicera",
+    "epithet": "maackii",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "amur honeysuckle"
+    ],
+    "family": "Caprifoliaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": [
+      "*"
+    ]
+  },
+  {
+    "id": "sp052",
+    "scientific_name": "Lonicera sempervirens",
+    "genus": "Lonicera",
+    "epithet": "sempervirens",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "trumpet honeysuckle"
+    ],
+    "family": "Caprifoliaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp053",
+    "scientific_name": "Sambucus canadensis",
+    "genus": "Sambucus",
+    "epithet": "canadensis",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "American elder",
+      "elderberry"
+    ],
+    "family": "Caprifoliaceae",
+    "family_alt": [
+      "Adoxaceae"
+    ],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp054",
+    "scientific_name": "Viburnum acerifolium",
+    "genus": "Viburnum",
+    "epithet": "acerifolium",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "mapleleaf viburnum"
+    ],
+    "family": "Caprifoliaceae",
+    "family_alt": [
+      "Adoxaceae"
+    ],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp055",
+    "scientific_name": "Viburnum dentatum",
+    "genus": "Viburnum",
+    "epithet": "dentatum",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "arrowwood viburnum"
+    ],
+    "family": "Caprifoliaceae",
+    "family_alt": [
+      "Adoxaceae"
+    ],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp056",
+    "scientific_name": "Viburnum lentago",
+    "genus": "Viburnum",
+    "epithet": "lentago",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "nannyberry viburnum"
+    ],
+    "family": "Caprifoliaceae",
+    "family_alt": [
+      "Adoxaceae"
+    ],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp057",
+    "scientific_name": "Viburnum nudum",
+    "genus": "Viburnum",
+    "epithet": "nudum",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "possumhaw viburnum"
+    ],
+    "family": "Caprifoliaceae",
+    "family_alt": [
+      "Adoxaceae"
+    ],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp058",
+    "scientific_name": "Viburnum prunifolium",
+    "genus": "Viburnum",
+    "epithet": "prunifolium",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "blackhaw"
+    ],
+    "family": "Caprifoliaceae",
+    "family_alt": [
+      "Adoxaceae"
+    ],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp059",
+    "scientific_name": "Viburnum rufidulum",
+    "genus": "Viburnum",
+    "epithet": "rufidulum",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "rusty blackhaw"
+    ],
+    "family": "Caprifoliaceae",
+    "family_alt": [
+      "Adoxaceae"
+    ],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp060",
+    "scientific_name": "Euonymus americanus",
+    "genus": "Euonymus",
+    "epithet": "americanus",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "strawberry bush"
+    ],
+    "family": "Celastraceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp061",
+    "scientific_name": "Euonymus atropurpureus",
+    "genus": "Euonymus",
+    "epithet": "atropurpureus",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "burningbush"
+    ],
+    "family": "Celastraceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp062",
+    "scientific_name": "Clethra alnifolia",
+    "genus": "Clethra",
+    "epithet": "alnifolia",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "sweet pepperbush"
+    ],
+    "family": "Clethraceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp063",
+    "scientific_name": "Hypericum spp.",
+    "genus": "Hypericum",
+    "epithet": "",
+    "infraspecific": "",
+    "genus_level": true,
+    "common_names": [
+      "St. John’s-wort"
+    ],
+    "family": "Clusiaceae",
+    "family_alt": [
+      "Hypericaceae"
+    ],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp064",
+    "scientific_name": "Cornus alternifolia",
+    "genus": "Cornus",
+    "epithet": "alternifolia",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "alternate-leaf dogwood"
+    ],
+    "family": "Cornaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp065",
+    "scientific_name": "Cornus amomum",
+    "genus": "Cornus",
+    "epithet": "amomum",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "silky dogwood"
+    ],
+    "family": "Cornaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp066",
+    "scientific_name": "Cornus drummondii",
+    "genus": "Cornus",
+    "epithet": "drummondii",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "rough-leaf dogwood",
+      "roughleaf dogwood"
+    ],
+    "family": "Cornaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp067",
+    "scientific_name": "Cornus florida",
+    "genus": "Cornus",
+    "epithet": "florida",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "flowering dogwood"
+    ],
+    "family": "Cornaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp068",
+    "scientific_name": "Cornus stricta",
+    "genus": "Cornus",
+    "epithet": "stricta",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "stiff dogwood",
+      "swamp dogwood"
+    ],
+    "family": "Cornaceae",
+    "family_alt": [],
+    "synonyms": [
+      "Cornus foemina"
+    ],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp069",
+    "scientific_name": "Nyssa aquatica",
+    "genus": "Nyssa",
+    "epithet": "aquatica",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "water tupelo"
+    ],
+    "family": "Cornaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp070",
+    "scientific_name": "Nyssa sylvatica var. biflora",
+    "genus": "Nyssa",
+    "epithet": "sylvatica",
+    "infraspecific": "var. biflora",
+    "genus_level": false,
+    "common_names": [
+      "swamp tupelo"
+    ],
+    "family": "Cornaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp071",
+    "scientific_name": "Nyssa sylvatica",
+    "genus": "Nyssa",
+    "epithet": "sylvatica",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "blackgum",
+      "black tupelo"
+    ],
+    "family": "Cornaceae",
+    "family_alt": [
+      "Nyssaceae"
+    ],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp072",
+    "scientific_name": "Chamaecyparis thyoides",
+    "genus": "Chamaecyparis",
+    "epithet": "thyoides",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Atlantic white-cedar"
+    ],
+    "family": "Cupressaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp073",
+    "scientific_name": "Cupressocyparis X leylandii",
+    "genus": "Cupressocyparis",
+    "epithet": "X leylandii",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Leyland cypress"
+    ],
+    "family": "Cupressaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": [
+      "#"
+    ]
+  },
+  {
+    "id": "sp074",
+    "scientific_name": "Juniperus virginiana",
+    "genus": "Juniperus",
+    "epithet": "virginiana",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "eastern redcedar"
+    ],
+    "family": "Cupressaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp075",
+    "scientific_name": "Thuja occidentalis",
+    "genus": "Thuja",
+    "epithet": "occidentalis",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "arborvitae",
+      "northern white cedar"
+    ],
+    "family": "Cupressaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": [
+      "#"
+    ]
+  },
+  {
+    "id": "sp076",
+    "scientific_name": "Cliftonia monophylla",
+    "genus": "Cliftonia",
+    "epithet": "monophylla",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "buckwheat-tree"
+    ],
+    "family": "Cyrillaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp077",
+    "scientific_name": "Cyrilla racemiflora",
+    "genus": "Cyrilla",
+    "epithet": "racemiflora",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "swamp cyrilla",
+      "white titi"
+    ],
+    "family": "Cyrillaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp078",
+    "scientific_name": "Diospyros virginiana",
+    "genus": "Diospyros",
+    "epithet": "virginiana",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "common persimmon"
+    ],
+    "family": "Ebenaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp079",
+    "scientific_name": "Elaeagnus pungens",
+    "genus": "Elaeagnus",
+    "epithet": "pungens",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "thorny olive"
+    ],
+    "family": "Elaeagnaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "taught",
+    "symbols": [
+      "*"
+    ]
+  },
+  {
+    "id": "sp080",
+    "scientific_name": "Elaeagnus umbellata",
+    "genus": "Elaeagnus",
+    "epithet": "umbellata",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "autumn olive",
+      "Japanese silverberry"
+    ],
+    "family": "Elaeagnaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": [
+      "*"
+    ]
+  },
+  {
+    "id": "sp081",
+    "scientific_name": "Gaylussacia dumosa",
+    "genus": "Gaylussacia",
+    "epithet": "dumosa",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "dwarf huckleberry"
+    ],
+    "family": "Ericaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp082",
+    "scientific_name": "Gaylussacia frondosa",
+    "genus": "Gaylussacia",
+    "epithet": "frondosa",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "dangleberry"
+    ],
+    "family": "Ericaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp083",
+    "scientific_name": "Kalmia latifolia",
+    "genus": "Kalmia",
+    "epithet": "latifolia",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "mountain laurel"
+    ],
+    "family": "Ericaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp084",
+    "scientific_name": "Leucothoe axillaris",
+    "genus": "Leucothoe",
+    "epithet": "axillaris",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "coastal doghobble"
+    ],
+    "family": "Ericaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp085",
+    "scientific_name": "Leucothoe racemosa",
+    "genus": "Leucothoe",
+    "epithet": "racemosa",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "swamp sweetbells",
+      "sweet-bells"
+    ],
+    "family": "Ericaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp086",
+    "scientific_name": "Lyonia ligustrina",
+    "genus": "Lyonia",
+    "epithet": "ligustrina",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "maleberry"
+    ],
+    "family": "Ericaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp087",
+    "scientific_name": "Lyonia lucida",
+    "genus": "Lyonia",
+    "epithet": "lucida",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "fetterbush"
+    ],
+    "family": "Ericaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp088",
+    "scientific_name": "Oxydendrum arboreum",
+    "genus": "Oxydendrum",
+    "epithet": "arboreum",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "sourwood"
+    ],
+    "family": "Ericaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp089",
+    "scientific_name": "Rhododendron canescens",
+    "genus": "Rhododendron",
+    "epithet": "canescens",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "wild azalea"
+    ],
+    "family": "Ericaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp090",
+    "scientific_name": "Rhododendron austrinum",
+    "genus": "Rhododendron",
+    "epithet": "austrinum",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "yellow azalea"
+    ],
+    "family": "Ericaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp091",
+    "scientific_name": "Vaccinium arboreum",
+    "genus": "Vaccinium",
+    "epithet": "arboreum",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "tree sparkleberry",
+      "farkleberry"
+    ],
+    "family": "Ericaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp092",
+    "scientific_name": "Vaccinium elliottii",
+    "genus": "Vaccinium",
+    "epithet": "elliottii",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Elliott’s huckleberry"
+    ],
+    "family": "Ericaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp093",
+    "scientific_name": "Vaccinium stamineum",
+    "genus": "Vaccinium",
+    "epithet": "stamineum",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "common deerberry"
+    ],
+    "family": "Ericaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp094",
+    "scientific_name": "Sapium sebiferum",
+    "genus": "Sapium",
+    "epithet": "sebiferum",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Chinese tallowtree"
+    ],
+    "family": "Euphorbiaceae",
+    "family_alt": [],
+    "synonyms": [
+      "Triadica sebifera"
+    ],
+    "in_course": "bold",
+    "symbols": [
+      "*",
+      "@"
+    ]
+  },
+  {
+    "id": "sp095",
+    "scientific_name": "Vernicia fordii",
+    "genus": "Vernicia",
+    "epithet": "fordii",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "tungoil tree"
+    ],
+    "family": "Euphorbiaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp096",
+    "scientific_name": "Cladrastis kentukea",
+    "genus": "Cladrastis",
+    "epithet": "kentukea",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "yellowwood"
+    ],
+    "family": "Fabaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "taught",
+    "symbols": []
+  },
+  {
+    "id": "sp097",
+    "scientific_name": "Parkinsonia aculeata",
+    "genus": "Parkinsonia",
+    "epithet": "aculeata",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Jerusalem-thorn"
+    ],
+    "family": "Fabaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp098",
+    "scientific_name": "Pueraria lobata",
+    "genus": "Pueraria",
+    "epithet": "lobata",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "kudzu"
+    ],
+    "family": "Fabaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": [
+      "*",
+      "@"
+    ]
+  },
+  {
+    "id": "sp099",
+    "scientific_name": "Robinia hispida",
+    "genus": "Robinia",
+    "epithet": "hispida",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "bristly locust"
+    ],
+    "family": "Fabaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp100",
+    "scientific_name": "Robinia pseudoacacia",
+    "genus": "Robinia",
+    "epithet": "pseudoacacia",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "black locust"
+    ],
+    "family": "Fabaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp101",
+    "scientific_name": "Wisteria floribunda",
+    "genus": "Wisteria",
+    "epithet": "floribunda",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Japanese wisteria"
+    ],
+    "family": "Fabaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": [
+      "*",
+      "@"
+    ]
+  },
+  {
+    "id": "sp102",
+    "scientific_name": "Castanea dentata",
+    "genus": "Castanea",
+    "epithet": "dentata",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "American chestnut"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp103",
+    "scientific_name": "Castanea mollissima",
+    "genus": "Castanea",
+    "epithet": "mollissima",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Chinese chestnut"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": [
+      "#"
+    ]
+  },
+  {
+    "id": "sp104",
+    "scientific_name": "Castanea ozarkensis",
+    "genus": "Castanea",
+    "epithet": "ozarkensis",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Ozark chinkapin"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp105",
+    "scientific_name": "Castanea pumila",
+    "genus": "Castanea",
+    "epithet": "pumila",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "chinkapin",
+      "chinquapin"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp106",
+    "scientific_name": "Fagus grandifolia",
+    "genus": "Fagus",
+    "epithet": "grandifolia",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "American beech"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp107",
+    "scientific_name": "Quercus acutissima",
+    "genus": "Quercus",
+    "epithet": "acutissima",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "sawtooth oak"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "taught",
+    "symbols": [
+      "#"
+    ]
+  },
+  {
+    "id": "sp108",
+    "scientific_name": "Quercus alba",
+    "genus": "Quercus",
+    "epithet": "alba",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "white oak"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp109",
+    "scientific_name": "Quercus arkansana",
+    "genus": "Quercus",
+    "epithet": "arkansana",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Arkansas oak"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp110",
+    "scientific_name": "Quercus austrina",
+    "genus": "Quercus",
+    "epithet": "austrina",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "bluff oak",
+      "bastard white oak"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp111",
+    "scientific_name": "Quercus bicolor",
+    "genus": "Quercus",
+    "epithet": "bicolor",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "swamp white oak"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp112",
+    "scientific_name": "Quercus coccinea",
+    "genus": "Quercus",
+    "epithet": "coccinea",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "scarlet oak"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp113",
+    "scientific_name": "Quercus durandii",
+    "genus": "Quercus",
+    "epithet": "durandii",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Durand oak"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [
+      "Quercus sinuata"
+    ],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp114",
+    "scientific_name": "Quercus falcata",
+    "genus": "Quercus",
+    "epithet": "falcata",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "southern red oak"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp115",
+    "scientific_name": "Quercus geminata",
+    "genus": "Quercus",
+    "epithet": "geminata",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "sand live oak"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp116",
+    "scientific_name": "Quercus hemisphaerica",
+    "genus": "Quercus",
+    "epithet": "hemisphaerica",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "laurel oak",
+      "Darlington oak"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp117",
+    "scientific_name": "Quercus incana",
+    "genus": "Quercus",
+    "epithet": "incana",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "bluejack oak"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp118",
+    "scientific_name": "Quercus laevis",
+    "genus": "Quercus",
+    "epithet": "laevis",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "turkey oak"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp119",
+    "scientific_name": "Quercus laurifolia",
+    "genus": "Quercus",
+    "epithet": "laurifolia",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "swamp laurel oak",
+      "diamond leaf oak"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp120",
+    "scientific_name": "Quercus lyrata",
+    "genus": "Quercus",
+    "epithet": "lyrata",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "overcup oak"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp121",
+    "scientific_name": "Quercus macrocarpa",
+    "genus": "Quercus",
+    "epithet": "macrocarpa",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "bur oak"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "taught",
+    "symbols": []
+  },
+  {
+    "id": "sp122",
+    "scientific_name": "Quercus margaretta",
+    "genus": "Quercus",
+    "epithet": "margaretta",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "runner oak",
+      "sand post oak"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp123",
+    "scientific_name": "Quercus marilandica",
+    "genus": "Quercus",
+    "epithet": "marilandica",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "blackjack oak"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp124",
+    "scientific_name": "Quercus michauxii",
+    "genus": "Quercus",
+    "epithet": "michauxii",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "swamp chestnut oak"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp125",
+    "scientific_name": "Quercus minima",
+    "genus": "Quercus",
+    "epithet": "minima",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "dwarf live oak"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp126",
+    "scientific_name": "Quercus montana",
+    "genus": "Quercus",
+    "epithet": "montana",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "chestnut oak"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [
+      "Quercus prinus"
+    ],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp127",
+    "scientific_name": "Quercus muehlenbergii",
+    "genus": "Quercus",
+    "epithet": "muehlenbergii",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "chinkapin oak"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp128",
+    "scientific_name": "Quercus myrtifolia",
+    "genus": "Quercus",
+    "epithet": "myrtifolia",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "myrtle oak"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp129",
+    "scientific_name": "Quercus nigra",
+    "genus": "Quercus",
+    "epithet": "nigra",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "water oak"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp130",
+    "scientific_name": "Quercus oglethorpensis",
+    "genus": "Quercus",
+    "epithet": "oglethorpensis",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Oglethorpe oak"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp131",
+    "scientific_name": "Quercus pagoda",
+    "genus": "Quercus",
+    "epithet": "pagoda",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "cherrybark oak"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp132",
+    "scientific_name": "Quercus palustris",
+    "genus": "Quercus",
+    "epithet": "palustris",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "pin oak"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "taught",
+    "symbols": []
+  },
+  {
+    "id": "sp133",
+    "scientific_name": "Quercus phellos",
+    "genus": "Quercus",
+    "epithet": "phellos",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "willow oak"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp134",
+    "scientific_name": "Quercus prinoides",
+    "genus": "Quercus",
+    "epithet": "prinoides",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "dwarf chinkapin oak"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp135",
+    "scientific_name": "Quercus pumila",
+    "genus": "Quercus",
+    "epithet": "pumila",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "running oak"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp136",
+    "scientific_name": "Quercus rubra",
+    "genus": "Quercus",
+    "epithet": "rubra",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "northern red oak"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp137",
+    "scientific_name": "Quercus shumardii",
+    "genus": "Quercus",
+    "epithet": "shumardii",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Shumard oak"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp138",
+    "scientific_name": "Quercus similis",
+    "genus": "Quercus",
+    "epithet": "similis",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "bottomland post oak"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp139",
+    "scientific_name": "Quercus stellata",
+    "genus": "Quercus",
+    "epithet": "stellata",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "post oak"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp140",
+    "scientific_name": "Quercus texana",
+    "genus": "Quercus",
+    "epithet": "texana",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Nuttall's oak"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [
+      "Quercus nuttallii"
+    ],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp141",
+    "scientific_name": "Quercus velutina",
+    "genus": "Quercus",
+    "epithet": "velutina",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "black oak"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp142",
+    "scientific_name": "Quercus virginiana",
+    "genus": "Quercus",
+    "epithet": "virginiana",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "live oak"
+    ],
+    "family": "Fagaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp143",
+    "scientific_name": "Ginkgo biloba",
+    "genus": "Ginkgo",
+    "epithet": "biloba",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "ginkgo"
+    ],
+    "family": "Ginkgoaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "taught",
+    "symbols": [
+      "#"
+    ]
+  },
+  {
+    "id": "sp144",
+    "scientific_name": "Hamamelis ovalis",
+    "genus": "Hamamelis",
+    "epithet": "ovalis",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "bigleaf witch-hazel"
+    ],
+    "family": "Hamamelidaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp145",
+    "scientific_name": "Hamamelis virginiana",
+    "genus": "Hamamelis",
+    "epithet": "virginiana",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "common witch-hazel"
+    ],
+    "family": "Hamamelidaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp146",
+    "scientific_name": "Liquidambar styraciflua",
+    "genus": "Liquidambar",
+    "epithet": "styraciflua",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "sweetgum"
+    ],
+    "family": "Hamamelidaceae",
+    "family_alt": [
+      "Altingiaceae"
+    ],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp147",
+    "scientific_name": "Aesculus glabra",
+    "genus": "Aesculus",
+    "epithet": "glabra",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Ohio buckeye"
+    ],
+    "family": "Hippocastanaceae",
+    "family_alt": [
+      "Sapindaceae"
+    ],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp148",
+    "scientific_name": "Aesculus pavia",
+    "genus": "Aesculus",
+    "epithet": "pavia",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "red buckeye"
+    ],
+    "family": "Hippocastanaceae",
+    "family_alt": [
+      "Sapindaceae"
+    ],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp149",
+    "scientific_name": "Hydrangea arborescens",
+    "genus": "Hydrangea",
+    "epithet": "arborescens",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "smooth hydrangea"
+    ],
+    "family": "Hydrangeaceae",
+    "family_alt": [
+      "Saxifragaceae"
+    ],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": [
+      "*"
+    ]
+  },
+  {
+    "id": "sp150",
+    "scientific_name": "Hydrangea macrophylla",
+    "genus": "Hydrangea",
+    "epithet": "macrophylla",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "bigleaf hydrangea"
+    ],
+    "family": "Hydrangeaceae",
+    "family_alt": [
+      "Saxifragaceae"
+    ],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": [
+      "#",
+      "*"
+    ]
+  },
+  {
+    "id": "sp151",
+    "scientific_name": "Hydrangea paniculata",
+    "genus": "Hydrangea",
+    "epithet": "paniculata",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "panicled hydrangea"
+    ],
+    "family": "Hydrangeaceae",
+    "family_alt": [
+      "Saxifragaceae"
+    ],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": [
+      "#",
+      "*"
+    ]
+  },
+  {
+    "id": "sp152",
+    "scientific_name": "Hydrangea quercifolia",
+    "genus": "Hydrangea",
+    "epithet": "quercifolia",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "oakleaf hydrangea"
+    ],
+    "family": "Hydrangeaceae",
+    "family_alt": [
+      "Saxifragaceae"
+    ],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": [
+      "*"
+    ]
+  },
+  {
+    "id": "sp153",
+    "scientific_name": "Illicium floridanum",
+    "genus": "Illicium",
+    "epithet": "floridanum",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Florida anise"
+    ],
+    "family": "Illiciaceae",
+    "family_alt": [
+      "Schisandraceae"
+    ],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp154",
+    "scientific_name": "Carya aquatica",
+    "genus": "Carya",
+    "epithet": "aquatica",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "water hickory",
+      "bitter pecan"
+    ],
+    "family": "Juglandaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp155",
+    "scientific_name": "Carya cordiformis",
+    "genus": "Carya",
+    "epithet": "cordiformis",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "bitternut hickory"
+    ],
+    "family": "Juglandaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp156",
+    "scientific_name": "Carya glabra var. glabra",
+    "genus": "Carya",
+    "epithet": "glabra",
+    "infraspecific": "var. glabra",
+    "genus_level": false,
+    "common_names": [
+      "pignut hickory"
+    ],
+    "family": "Juglandaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp157",
+    "scientific_name": "Carya glabra var. odorata",
+    "genus": "Carya",
+    "epithet": "glabra",
+    "infraspecific": "var. odorata",
+    "genus_level": false,
+    "common_names": [
+      "red hickory"
+    ],
+    "family": "Juglandaceae",
+    "family_alt": [],
+    "synonyms": [
+      "Carya ovalis"
+    ],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp158",
+    "scientific_name": "Carya illinoinensis",
+    "genus": "Carya",
+    "epithet": "illinoinensis",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "pecan"
+    ],
+    "family": "Juglandaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp159",
+    "scientific_name": "Carya laciniosa",
+    "genus": "Carya",
+    "epithet": "laciniosa",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "shellbark hickory"
+    ],
+    "family": "Juglandaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp160",
+    "scientific_name": "Carya leiodermis",
+    "genus": "Carya",
+    "epithet": "leiodermis",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "swamp hickory"
+    ],
+    "family": "Juglandaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp161",
+    "scientific_name": "Carya myristiciformis",
+    "genus": "Carya",
+    "epithet": "myristiciformis",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "nutmeg hickory"
+    ],
+    "family": "Juglandaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp162",
+    "scientific_name": "Carya ovata var. ovata",
+    "genus": "Carya",
+    "epithet": "ovata",
+    "infraspecific": "var. ovata",
+    "genus_level": false,
+    "common_names": [
+      "shagbark hickory"
+    ],
+    "family": "Juglandaceae",
+    "family_alt": [],
+    "synonyms": [
+      "Carya ovata"
+    ],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp163",
+    "scientific_name": "Carya ovata var. australis",
+    "genus": "Carya",
+    "epithet": "ovata",
+    "infraspecific": "var. australis",
+    "genus_level": false,
+    "common_names": [
+      "southern shagbark hickory"
+    ],
+    "family": "Juglandaceae",
+    "family_alt": [],
+    "synonyms": [
+      "Carya carolinae-septentrionalis"
+    ],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp164",
+    "scientific_name": "Carya pallida",
+    "genus": "Carya",
+    "epithet": "pallida",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "sand hickory"
+    ],
+    "family": "Juglandaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp165",
+    "scientific_name": "Carya tomentosa",
+    "genus": "Carya",
+    "epithet": "tomentosa",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "mockernut hickory"
+    ],
+    "family": "Juglandaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp166",
+    "scientific_name": "Juglans cinerea",
+    "genus": "Juglans",
+    "epithet": "cinerea",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "butternut"
+    ],
+    "family": "Juglandaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp167",
+    "scientific_name": "Juglans nigra",
+    "genus": "Juglans",
+    "epithet": "nigra",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "black walnut"
+    ],
+    "family": "Juglandaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp168",
+    "scientific_name": "Cinnamomum camphora",
+    "genus": "Cinnamomum",
+    "epithet": "camphora",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "camphor-tree"
+    ],
+    "family": "Lauraceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": [
+      "*"
+    ]
+  },
+  {
+    "id": "sp169",
+    "scientific_name": "Lindera benzoin",
+    "genus": "Lindera",
+    "epithet": "benzoin",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "spicebush"
+    ],
+    "family": "Lauraceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp170",
+    "scientific_name": "Lindera melissifolia",
+    "genus": "Lindera",
+    "epithet": "melissifolia",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "pondberry"
+    ],
+    "family": "Lauraceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp171",
+    "scientific_name": "Persea borbonia",
+    "genus": "Persea",
+    "epithet": "borbonia",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "redbay"
+    ],
+    "family": "Lauraceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp172",
+    "scientific_name": "Persea palustris",
+    "genus": "Persea",
+    "epithet": "palustris",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "swampbay"
+    ],
+    "family": "Lauraceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp173",
+    "scientific_name": "Sassafras albidum",
+    "genus": "Sassafras",
+    "epithet": "albidum",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "sassafras"
+    ],
+    "family": "Lauraceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp174",
+    "scientific_name": "Lespedeza bicolor",
+    "genus": "Lespedeza",
+    "epithet": "bicolor",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "bush clover",
+      "shrub lespedeza"
+    ],
+    "family": "Lauraceae",
+    "family_alt": [
+      "Fabaceae"
+    ],
+    "synonyms": [],
+    "in_course": "taught",
+    "symbols": [
+      "#"
+    ]
+  },
+  {
+    "id": "sp175",
+    "scientific_name": "Gelsemium sempervirens",
+    "genus": "Gelsemium",
+    "epithet": "sempervirens",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Carolina jessamine",
+      "Carolina jasmine"
+    ],
+    "family": "Loganiaceae",
+    "family_alt": [
+      "Gelsemiaceae"
+    ],
+    "synonyms": [],
+    "in_course": "taught",
+    "symbols": []
+  },
+  {
+    "id": "sp176",
+    "scientific_name": "Lagerstroemia indica",
+    "genus": "Lagerstroemia",
+    "epithet": "indica",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "crepe-myrtle",
+      "crapemyrtle",
+      "crape myrtle"
+    ],
+    "family": "Lythraceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "taught",
+    "symbols": [
+      "#"
+    ]
+  },
+  {
+    "id": "sp177",
+    "scientific_name": "Liriodendron tulipifera",
+    "genus": "Liriodendron",
+    "epithet": "tulipifera",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "yellow-poplar",
+      "tulip poplar"
+    ],
+    "family": "Magnoliaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp178",
+    "scientific_name": "Magnolia acuminata",
+    "genus": "Magnolia",
+    "epithet": "acuminata",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "cucumbertree"
+    ],
+    "family": "Magnoliaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp179",
+    "scientific_name": "Magnolia grandiflora",
+    "genus": "Magnolia",
+    "epithet": "grandiflora",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "southern magnolia"
+    ],
+    "family": "Magnoliaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp180",
+    "scientific_name": "Magnolia macrophylla",
+    "genus": "Magnolia",
+    "epithet": "macrophylla",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "bigleaf magnolia"
+    ],
+    "family": "Magnoliaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "taught",
+    "symbols": []
+  },
+  {
+    "id": "sp181",
+    "scientific_name": "Magnolia pyramidata",
+    "genus": "Magnolia",
+    "epithet": "pyramidata",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "pyramid magnolia"
+    ],
+    "family": "Magnoliaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp182",
+    "scientific_name": "Magnolia tripetala",
+    "genus": "Magnolia",
+    "epithet": "tripetala",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "umbrella magnolia"
+    ],
+    "family": "Magnoliaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp183",
+    "scientific_name": "Magnolia virginiana",
+    "genus": "Magnolia",
+    "epithet": "virginiana",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "sweetbay",
+      "sweetbay magnolia"
+    ],
+    "family": "Magnoliaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp184",
+    "scientific_name": "Melia azedarach",
+    "genus": "Melia",
+    "epithet": "azedarach",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "chinaberry",
+      "chinaberry tree"
+    ],
+    "family": "Meliaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": [
+      "*",
+      "@"
+    ]
+  },
+  {
+    "id": "sp185",
+    "scientific_name": "Cocculus carolinus",
+    "genus": "Cocculus",
+    "epithet": "carolinus",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "red-berried moonseed"
+    ],
+    "family": "Menispermaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp186",
+    "scientific_name": "Albizia julibrissin",
+    "genus": "Albizia",
+    "epithet": "julibrissin",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "silktree",
+      "mimosa"
+    ],
+    "family": "Mimosaceae",
+    "family_alt": [
+      "Fabaceae"
+    ],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": [
+      "*",
+      "@"
+    ]
+  },
+  {
+    "id": "sp187",
+    "scientific_name": "Broussonetia papyrifera",
+    "genus": "Broussonetia",
+    "epithet": "papyrifera",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "paper-mulberry"
+    ],
+    "family": "Moraceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": [
+      "#"
+    ]
+  },
+  {
+    "id": "sp188",
+    "scientific_name": "Maclura pomifera",
+    "genus": "Maclura",
+    "epithet": "pomifera",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Osage-orange",
+      "bois d'arc",
+      "Osage orange"
+    ],
+    "family": "Moraceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp189",
+    "scientific_name": "Morus alba",
+    "genus": "Morus",
+    "epithet": "alba",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "white mulberry"
+    ],
+    "family": "Moraceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": [
+      "#"
+    ]
+  },
+  {
+    "id": "sp190",
+    "scientific_name": "Morus rubra",
+    "genus": "Morus",
+    "epithet": "rubra",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "red mulberry"
+    ],
+    "family": "Moraceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp191",
+    "scientific_name": "Myrica cerifera",
+    "genus": "Myrica",
+    "epithet": "cerifera",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "southern wax myrtle",
+      "bayberry"
+    ],
+    "family": "Myricaceae",
+    "family_alt": [],
+    "synonyms": [
+      "Morella cerifera"
+    ],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp192",
+    "scientific_name": "Myrica heterophylla",
+    "genus": "Myrica",
+    "epithet": "heterophylla",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "evergreen bayberry"
+    ],
+    "family": "Myricaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp193",
+    "scientific_name": "Myrica inodora",
+    "genus": "Myrica",
+    "epithet": "inodora",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "odorless bayberry"
+    ],
+    "family": "Myricaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp194",
+    "scientific_name": "Chionanthus virginicus",
+    "genus": "Chionanthus",
+    "epithet": "virginicus",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "fringetree",
+      "fringe tree",
+      "old man's beard"
+    ],
+    "family": "Oleaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "taught",
+    "symbols": []
+  },
+  {
+    "id": "sp195",
+    "scientific_name": "Forestiera acuminata",
+    "genus": "Forestiera",
+    "epithet": "acuminata",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "swamp-privet"
+    ],
+    "family": "Oleaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp196",
+    "scientific_name": "Fraxinus americana",
+    "genus": "Fraxinus",
+    "epithet": "americana",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "white ash"
+    ],
+    "family": "Oleaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp197",
+    "scientific_name": "Fraxinus caroliniana",
+    "genus": "Fraxinus",
+    "epithet": "caroliniana",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Carolina ash"
+    ],
+    "family": "Oleaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp198",
+    "scientific_name": "Fraxinus pennsylvanica",
+    "genus": "Fraxinus",
+    "epithet": "pennsylvanica",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "green ash"
+    ],
+    "family": "Oleaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp199",
+    "scientific_name": "Fraxinus profunda",
+    "genus": "Fraxinus",
+    "epithet": "profunda",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "pumpkin ash"
+    ],
+    "family": "Oleaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp200",
+    "scientific_name": "Fraxinus quadrangulata",
+    "genus": "Fraxinus",
+    "epithet": "quadrangulata",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "blue ash"
+    ],
+    "family": "Oleaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp201",
+    "scientific_name": "Ligustrum japonicum",
+    "genus": "Ligustrum",
+    "epithet": "japonicum",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Japanese privet"
+    ],
+    "family": "Oleaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": [
+      "*",
+      "@"
+    ]
+  },
+  {
+    "id": "sp202",
+    "scientific_name": "Ligustrum sinense",
+    "genus": "Ligustrum",
+    "epithet": "sinense",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Chinese privet"
+    ],
+    "family": "Oleaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": [
+      "*",
+      "@"
+    ]
+  },
+  {
+    "id": "sp203",
+    "scientific_name": "Osmanthus americanus",
+    "genus": "Osmanthus",
+    "epithet": "americanus",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "devilwood"
+    ],
+    "family": "Oleaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp204",
+    "scientific_name": "Pinus echinata",
+    "genus": "Pinus",
+    "epithet": "echinata",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "shortleaf pine"
+    ],
+    "family": "Pinaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp205",
+    "scientific_name": "Pinus elliottii",
+    "genus": "Pinus",
+    "epithet": "elliottii",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "slash pine"
+    ],
+    "family": "Pinaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp206",
+    "scientific_name": "Pinus glabra",
+    "genus": "Pinus",
+    "epithet": "glabra",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "spruce pine"
+    ],
+    "family": "Pinaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp207",
+    "scientific_name": "Pinus palustris",
+    "genus": "Pinus",
+    "epithet": "palustris",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "longleaf pine"
+    ],
+    "family": "Pinaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "taught",
+    "symbols": []
+  },
+  {
+    "id": "sp208",
+    "scientific_name": "Pinus X sondereggeri",
+    "genus": "Pinus",
+    "epithet": "X sondereggeri",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Sonderegger pine"
+    ],
+    "family": "Pinaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp209",
+    "scientific_name": "Pinus taeda",
+    "genus": "Pinus",
+    "epithet": "taeda",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "loblolly pine"
+    ],
+    "family": "Pinaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp210",
+    "scientific_name": "Pinus virginiana",
+    "genus": "Pinus",
+    "epithet": "virginiana",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Virginia pine"
+    ],
+    "family": "Pinaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp211",
+    "scientific_name": "Tsuga canadensis",
+    "genus": "Tsuga",
+    "epithet": "canadensis",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "eastern hemlock"
+    ],
+    "family": "Pinaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp212",
+    "scientific_name": "Platanus occidentalis",
+    "genus": "Platanus",
+    "epithet": "occidentalis",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "American sycamore"
+    ],
+    "family": "Platanaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp213",
+    "scientific_name": "Arundinaria gigantea",
+    "genus": "Arundinaria",
+    "epithet": "gigantea",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "switchcane"
+    ],
+    "family": "Poaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp214",
+    "scientific_name": "Phyllostachys spp.",
+    "genus": "Phyllostachys",
+    "epithet": "",
+    "infraspecific": "",
+    "genus_level": true,
+    "common_names": [
+      "bamboo"
+    ],
+    "family": "Poaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp215",
+    "scientific_name": "Berchemia scandens",
+    "genus": "Berchemia",
+    "epithet": "scandens",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Alabama supplejack",
+      "rattan"
+    ],
+    "family": "Rhamnaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp216",
+    "scientific_name": "Ceanothus americanus",
+    "genus": "Ceanothus",
+    "epithet": "americanus",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "New Jersey tea"
+    ],
+    "family": "Rhamnaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp217",
+    "scientific_name": "Rhamnus caroliniana",
+    "genus": "Rhamnus",
+    "epithet": "caroliniana",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Carolina buckthorn"
+    ],
+    "family": "Rhamnaceae",
+    "family_alt": [],
+    "synonyms": [
+      "Frangula caroliniana"
+    ],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp218",
+    "scientific_name": "Amelanchier arborea",
+    "genus": "Amelanchier",
+    "epithet": "arborea",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "downy serviceberry"
+    ],
+    "family": "Rosaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp219",
+    "scientific_name": "Aronia arbutifolia",
+    "genus": "Aronia",
+    "epithet": "arbutifolia",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "red chokeberry"
+    ],
+    "family": "Rosaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp220",
+    "scientific_name": "Crataegus aestivalis",
+    "genus": "Crataegus",
+    "epithet": "aestivalis",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "May hawthorn"
+    ],
+    "family": "Rosaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp221",
+    "scientific_name": "Crataegus flabellata",
+    "genus": "Crataegus",
+    "epithet": "flabellata",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "fanleaf hawthorn"
+    ],
+    "family": "Rosaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp222",
+    "scientific_name": "Crataegus flava",
+    "genus": "Crataegus",
+    "epithet": "flava",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "yellow hawthorn",
+      "southern haw"
+    ],
+    "family": "Rosaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp223",
+    "scientific_name": "Crataegus marshallii",
+    "genus": "Crataegus",
+    "epithet": "marshallii",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "parsley hawthorn"
+    ],
+    "family": "Rosaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp224",
+    "scientific_name": "Crataegus opaca",
+    "genus": "Crataegus",
+    "epithet": "opaca",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "mayhaw"
+    ],
+    "family": "Rosaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp225",
+    "scientific_name": "Crataegus spathulata",
+    "genus": "Crataegus",
+    "epithet": "spathulata",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "littlehip hawthorn"
+    ],
+    "family": "Rosaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp226",
+    "scientific_name": "Crataegus uniflora",
+    "genus": "Crataegus",
+    "epithet": "uniflora",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "one-flower hawthorn"
+    ],
+    "family": "Rosaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp227",
+    "scientific_name": "Crataegus spp.",
+    "genus": "Crataegus",
+    "epithet": "",
+    "infraspecific": "",
+    "genus_level": true,
+    "common_names": [
+      "hawthorn"
+    ],
+    "family": "Rosaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp228",
+    "scientific_name": "Malus angustifolia",
+    "genus": "Malus",
+    "epithet": "angustifolia",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "southern crabapple"
+    ],
+    "family": "Rosaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp229",
+    "scientific_name": "Prunus americana",
+    "genus": "Prunus",
+    "epithet": "americana",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "American plum"
+    ],
+    "family": "Rosaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp230",
+    "scientific_name": "Prunus angustifolia",
+    "genus": "Prunus",
+    "epithet": "angustifolia",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Chickasaw plum"
+    ],
+    "family": "Rosaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp231",
+    "scientific_name": "Prunus caroliniana",
+    "genus": "Prunus",
+    "epithet": "caroliniana",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Carolina laurelcherry"
+    ],
+    "family": "Rosaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp232",
+    "scientific_name": "Prunus mexicana",
+    "genus": "Prunus",
+    "epithet": "mexicana",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Mexican plum"
+    ],
+    "family": "Rosaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp233",
+    "scientific_name": "Prunus serotina",
+    "genus": "Prunus",
+    "epithet": "serotina",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "black cherry"
+    ],
+    "family": "Rosaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp234",
+    "scientific_name": "Prunus umbellata",
+    "genus": "Prunus",
+    "epithet": "umbellata",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "flatwoods plum",
+      "hog plum"
+    ],
+    "family": "Rosaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp235",
+    "scientific_name": "Pyrus calleryana",
+    "genus": "Pyrus",
+    "epithet": "calleryana",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Bradford pear",
+      "callery pear"
+    ],
+    "family": "Rosaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "taught",
+    "symbols": [
+      "#"
+    ]
+  },
+  {
+    "id": "sp236",
+    "scientific_name": "Rosa carolina",
+    "genus": "Rosa",
+    "epithet": "carolina",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "wild rose"
+    ],
+    "family": "Rosaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp237",
+    "scientific_name": "Rosa multiflora",
+    "genus": "Rosa",
+    "epithet": "multiflora",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "multiflora rose"
+    ],
+    "family": "Rosaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": [
+      "*"
+    ]
+  },
+  {
+    "id": "sp238",
+    "scientific_name": "Rubus spp.",
+    "genus": "Rubus",
+    "epithet": "",
+    "infraspecific": "",
+    "genus_level": true,
+    "common_names": [
+      "brambles",
+      "blackberry",
+      "dewberry"
+    ],
+    "family": "Rosaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp239",
+    "scientific_name": "Cephalanthus occidentalis",
+    "genus": "Cephalanthus",
+    "epithet": "occidentalis",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "common buttonbush"
+    ],
+    "family": "Rubiaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp240",
+    "scientific_name": "Mitchella repens",
+    "genus": "Mitchella",
+    "epithet": "repens",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "partridge-berry"
+    ],
+    "family": "Rubiaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp241",
+    "scientific_name": "Poncirus trifoliata",
+    "genus": "Poncirus",
+    "epithet": "trifoliata",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "trifoliate orange"
+    ],
+    "family": "Rutaceae",
+    "family_alt": [],
+    "synonyms": [
+      "Citrus trifoliata"
+    ],
+    "in_course": "bold",
+    "symbols": [
+      "*",
+      "@"
+    ]
+  },
+  {
+    "id": "sp242",
+    "scientific_name": "Ptelea trifoliata",
+    "genus": "Ptelea",
+    "epithet": "trifoliata",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "common hoptree"
+    ],
+    "family": "Rutaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp243",
+    "scientific_name": "Zanthoxylum clava-herculis",
+    "genus": "Zanthoxylum",
+    "epithet": "clava-herculis",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Hercules'-club"
+    ],
+    "family": "Rutaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp244",
+    "scientific_name": "Populus alba",
+    "genus": "Populus",
+    "epithet": "alba",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "white poplar"
+    ],
+    "family": "Salicaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": [
+      "#"
+    ]
+  },
+  {
+    "id": "sp245",
+    "scientific_name": "Populus deltoides",
+    "genus": "Populus",
+    "epithet": "deltoides",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "eastern cottonwood"
+    ],
+    "family": "Salicaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp246",
+    "scientific_name": "Populus heterophylla",
+    "genus": "Populus",
+    "epithet": "heterophylla",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "swamp cottonwood"
+    ],
+    "family": "Salicaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp247",
+    "scientific_name": "Salix babylonica",
+    "genus": "Salix",
+    "epithet": "babylonica",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "weeping willow"
+    ],
+    "family": "Salicaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": [
+      "#"
+    ]
+  },
+  {
+    "id": "sp248",
+    "scientific_name": "Salix caroliniana",
+    "genus": "Salix",
+    "epithet": "caroliniana",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "coastal plain willow"
+    ],
+    "family": "Salicaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp249",
+    "scientific_name": "Salix nigra",
+    "genus": "Salix",
+    "epithet": "nigra",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "black willow"
+    ],
+    "family": "Salicaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp250",
+    "scientific_name": "Koelreuteria paniculata",
+    "genus": "Koelreuteria",
+    "epithet": "paniculata",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "goldenrain-tree"
+    ],
+    "family": "Sapindaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": [
+      "#"
+    ]
+  },
+  {
+    "id": "sp251",
+    "scientific_name": "Sideroxylon lanuginosum",
+    "genus": "Sideroxylon",
+    "epithet": "lanuginosum",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "gum bumelia"
+    ],
+    "family": "Sapotaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp252",
+    "scientific_name": "Sideroxylon lycioides",
+    "genus": "Sideroxylon",
+    "epithet": "lycioides",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "buckthorn bumelia"
+    ],
+    "family": "Sapotaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp253",
+    "scientific_name": "Itea virginica",
+    "genus": "Itea",
+    "epithet": "virginica",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Virginia willow",
+      "Virginia sweetspire"
+    ],
+    "family": "Saxifragaceae",
+    "family_alt": [
+      "Iteaceae"
+    ],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": [
+      "*"
+    ]
+  },
+  {
+    "id": "sp254",
+    "scientific_name": "Paulownia tomentosa",
+    "genus": "Paulownia",
+    "epithet": "tomentosa",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "royal paulownia"
+    ],
+    "family": "Scrophulariaceae",
+    "family_alt": [
+      "Paulowniaceae"
+    ],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": [
+      "*"
+    ]
+  },
+  {
+    "id": "sp255",
+    "scientific_name": "Ailanthus altissima",
+    "genus": "Ailanthus",
+    "epithet": "altissima",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "tree-of-heaven"
+    ],
+    "family": "Simaroubaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": [
+      "*"
+    ]
+  },
+  {
+    "id": "sp256",
+    "scientific_name": "Smilax spp.",
+    "genus": "Smilax",
+    "epithet": "",
+    "infraspecific": "",
+    "genus_level": true,
+    "common_names": [
+      "greenbrier",
+      "smilax",
+      "catbriar"
+    ],
+    "family": "Smilacaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp257",
+    "scientific_name": "Staphylea trifolia",
+    "genus": "Staphylea",
+    "epithet": "trifolia",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "American bladdernut"
+    ],
+    "family": "Staphyleaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp258",
+    "scientific_name": "Halesia diptera",
+    "genus": "Halesia",
+    "epithet": "diptera",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "two-wing silverbell"
+    ],
+    "family": "Styracaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp259",
+    "scientific_name": "Styrax americanus",
+    "genus": "Styrax",
+    "epithet": "americanus",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "American snowbell"
+    ],
+    "family": "Styracaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp260",
+    "scientific_name": "Styrax grandifolius",
+    "genus": "Styrax",
+    "epithet": "grandifolius",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "bigleaf snowbell"
+    ],
+    "family": "Styracaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp261",
+    "scientific_name": "Symplocos tinctoria",
+    "genus": "Symplocos",
+    "epithet": "tinctoria",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "sweetleaf"
+    ],
+    "family": "Symplocaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp262",
+    "scientific_name": "Taxodium distichum var. distichum",
+    "genus": "Taxodium",
+    "epithet": "distichum",
+    "infraspecific": "var. distichum",
+    "genus_level": false,
+    "common_names": [
+      "baldcypress"
+    ],
+    "family": "Taxodiaceae",
+    "family_alt": [
+      "Cupressaceae"
+    ],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp263",
+    "scientific_name": "Taxodium distichum var. imbricarium",
+    "genus": "Taxodium",
+    "epithet": "distichum",
+    "infraspecific": "var. imbricarium",
+    "genus_level": false,
+    "common_names": [
+      "pondcypress"
+    ],
+    "family": "Taxodiaceae",
+    "family_alt": [
+      "Cupressaceae"
+    ],
+    "synonyms": [],
+    "in_course": "taught",
+    "symbols": []
+  },
+  {
+    "id": "sp264",
+    "scientific_name": "Gordonia lasianthus",
+    "genus": "Gordonia",
+    "epithet": "lasianthus",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "loblolly-bay"
+    ],
+    "family": "Theaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp265",
+    "scientific_name": "Stewartia malacodendron",
+    "genus": "Stewartia",
+    "epithet": "malacodendron",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "silky-camelia"
+    ],
+    "family": "Theaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp266",
+    "scientific_name": "Stewartia ovata",
+    "genus": "Stewartia",
+    "epithet": "ovata",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "mountain stewartia"
+    ],
+    "family": "Theaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp267",
+    "scientific_name": "Tilia americana",
+    "genus": "Tilia",
+    "epithet": "americana",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "American basswood",
+      "linden"
+    ],
+    "family": "Tiliaceae",
+    "family_alt": [
+      "Malvaceae"
+    ],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp268",
+    "scientific_name": "Tilia americana var. caroliniana",
+    "genus": "Tilia",
+    "epithet": "americana",
+    "infraspecific": "var. caroliniana",
+    "genus_level": false,
+    "common_names": [
+      "Carolina basswood"
+    ],
+    "family": "Tiliaceae",
+    "family_alt": [
+      "Malvaceae"
+    ],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp269",
+    "scientific_name": "Tilia americana var. heterophylla",
+    "genus": "Tilia",
+    "epithet": "americana",
+    "infraspecific": "var. heterophylla",
+    "genus_level": false,
+    "common_names": [
+      "white basswood"
+    ],
+    "family": "Tiliaceae",
+    "family_alt": [
+      "Malvaceae"
+    ],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp270",
+    "scientific_name": "Celtis laevigata",
+    "genus": "Celtis",
+    "epithet": "laevigata",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "sugarberry"
+    ],
+    "family": "Ulmaceae",
+    "family_alt": [
+      "Cannabaceae"
+    ],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": [
+      "*"
+    ]
+  },
+  {
+    "id": "sp271",
+    "scientific_name": "Celtis occidentalis",
+    "genus": "Celtis",
+    "epithet": "occidentalis",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "hackberry"
+    ],
+    "family": "Ulmaceae",
+    "family_alt": [
+      "Cannabaceae"
+    ],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": [
+      "*"
+    ]
+  },
+  {
+    "id": "sp272",
+    "scientific_name": "Celtis tenuifolia",
+    "genus": "Celtis",
+    "epithet": "tenuifolia",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "dwarf hackberry"
+    ],
+    "family": "Ulmaceae",
+    "family_alt": [
+      "Cannabaceae"
+    ],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": [
+      "*"
+    ]
+  },
+  {
+    "id": "sp273",
+    "scientific_name": "Planera aquatica",
+    "genus": "Planera",
+    "epithet": "aquatica",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "planertree"
+    ],
+    "family": "Ulmaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp274",
+    "scientific_name": "Ulmus alata",
+    "genus": "Ulmus",
+    "epithet": "alata",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "winged elm"
+    ],
+    "family": "Ulmaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp275",
+    "scientific_name": "Ulmus americana",
+    "genus": "Ulmus",
+    "epithet": "americana",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "American elm"
+    ],
+    "family": "Ulmaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp276",
+    "scientific_name": "Ulmus crassifolia",
+    "genus": "Ulmus",
+    "epithet": "crassifolia",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "cedar elm"
+    ],
+    "family": "Ulmaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp277",
+    "scientific_name": "Ulmus parvifolia",
+    "genus": "Ulmus",
+    "epithet": "parvifolia",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Chinese elm",
+      "lacebark elm"
+    ],
+    "family": "Ulmaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "taught",
+    "symbols": [
+      "#"
+    ]
+  },
+  {
+    "id": "sp278",
+    "scientific_name": "Ulmus rubra",
+    "genus": "Ulmus",
+    "epithet": "rubra",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "slippery elm"
+    ],
+    "family": "Ulmaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp279",
+    "scientific_name": "Ulmus serotina",
+    "genus": "Ulmus",
+    "epithet": "serotina",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "September elm"
+    ],
+    "family": "Ulmaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp280",
+    "scientific_name": "Avicennia germinans",
+    "genus": "Avicennia",
+    "epithet": "germinans",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "black mangrove"
+    ],
+    "family": "Verbenaceae",
+    "family_alt": [
+      "Acanthaceae"
+    ],
+    "synonyms": [],
+    "in_course": "listed",
+    "symbols": []
+  },
+  {
+    "id": "sp281",
+    "scientific_name": "Callicarpa americana",
+    "genus": "Callicarpa",
+    "epithet": "americana",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "American beautyberry"
+    ],
+    "family": "Verbenaceae",
+    "family_alt": [
+      "Lamiaceae"
+    ],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp282",
+    "scientific_name": "Ampelopsis arborea",
+    "genus": "Ampelopsis",
+    "epithet": "arborea",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "pepper-vine",
+      "pepper vine"
+    ],
+    "family": "Vitaceae",
+    "family_alt": [],
+    "synonyms": [
+      "Nekemias arborea"
+    ],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp283",
+    "scientific_name": "Parthenocissus quinquefolia",
+    "genus": "Parthenocissus",
+    "epithet": "quinquefolia",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Virginia creeper"
+    ],
+    "family": "Vitaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp284",
+    "scientific_name": "Vitis aestivalis",
+    "genus": "Vitis",
+    "epithet": "aestivalis",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "summer grape"
+    ],
+    "family": "Vitaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp285",
+    "scientific_name": "Vitis rotundifolia",
+    "genus": "Vitis",
+    "epithet": "rotundifolia",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "muscadine grape"
+    ],
+    "family": "Vitaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "bold",
+    "symbols": []
+  },
+  {
+    "id": "sp901",
+    "scientific_name": "Acer palmatum",
+    "genus": "Acer",
+    "epithet": "palmatum",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Japanese maple"
+    ],
+    "family": "Sapindaceae",
+    "family_alt": [
+      "Aceraceae"
+    ],
+    "synonyms": [],
+    "in_course": "extra",
+    "symbols": []
+  },
+  {
+    "id": "sp902",
+    "scientific_name": "Ilex cornuta",
+    "genus": "Ilex",
+    "epithet": "cornuta",
+    "infraspecific": "",
+    "genus_level": false,
+    "common_names": [
+      "Chinese holly",
+      "horned holly"
+    ],
+    "family": "Aquifoliaceae",
+    "family_alt": [],
+    "synonyms": [],
+    "in_course": "extra",
+    "symbols": []
+  }
+]
