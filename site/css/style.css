@@ -32,7 +32,8 @@ body {
 .masthead { border-bottom: 1px solid var(--rule); }
 .bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .25rem 1.5rem; padding-top: .7rem; padding-bottom: .7rem; }
 .site-title { color: var(--ink); font-weight: 600; font-size: 1.25rem; text-decoration: none; }
-.masthead nav a { margin-left: 1.25rem; color: var(--ink); }
+.masthead nav a { margin-left: 1.25rem; color: var(--ink); font-weight: 600; text-decoration: none; }
+.masthead nav a:hover { text-decoration: underline; }
 .masthead nav a:first-child { margin-left: 0; }
 
 a { color: var(--link); }

@@ -11,7 +11,7 @@ cands = {}
 for l in open('data/photos/all_candidates.jsonl'):
     r = json.loads(l); cands[r['candidate_id']] = r
 labels = {}
-for f in sorted(glob.glob('data/photos/checks/chunk_*.jsonl') + glob.glob('data/photos/checks3/chunk_*.jsonl')):
+for f in sorted(glob.glob('data/photos/checks/chunk_*.jsonl') + glob.glob('data/photos/checks3/chunk_*.jsonl') + glob.glob('data/photos/checks4/chunk_*.jsonl')):
     for l in open(f):
         if l.strip():
             r = json.loads(l); labels[r['id']] = r['label']

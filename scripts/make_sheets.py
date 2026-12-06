@@ -43,7 +43,7 @@ for mf in ['data/photos/candidates/manifest.jsonl', 'data/photos/inat/manifest_i
         rows.append(r)
 if args.unchecked:
     done = set()
-    for f in glob.glob('data/photos/checks/chunk_*.jsonl') + glob.glob('data/photos/checks3/chunk_*.jsonl'):
+    for f in glob.glob('data/photos/checks/chunk_*.jsonl') + glob.glob('data/photos/checks3/chunk_*.jsonl') + glob.glob('data/photos/checks4/chunk_*.jsonl'):
         for l in open(f):
             if l.strip(): done.add(json.loads(l)['id'])
     rows = [r for r in rows if r['candidate_id'] not in done]
