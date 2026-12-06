@@ -1,10 +1,11 @@
 import { loadData } from './data.js';
 import { loadSettings, saveSettings, loadProgress, saveProgress, clearAll } from './storage.js';
 import { defaultSettings, buildSession, gradeQuestion, recordResult } from './quiz.js';
+import { renderHome } from './home.js';
 import { renderConfigure, renderQuestion, renderSummary, renderGallery, renderAbout, renderError } from './ui.js';
 
 const mainEl = document.getElementById('main');
-const state = { data: null, settings: null, progress: {}, session: null };
+const state = { heroIds: [], data: null, settings: null, progress: {}, session: null };
 
 // Move focus to the first element marked data-focus (or to <main>), so screen readers announce the change.
 function mount(el) {
@@ -101,7 +102,12 @@ function retry(ids) {
 
 function route() {
   const name = decodeURIComponent(window.location.hash.replace(/^#\/?/, ''));
-  if (name === 'about') {
+  if (name === '' || name === 'home') {
+    mount(renderHome(state.data, feature => {
+      state.settings = { ...state.settings, features: [feature] };
+      saveSettings(state.settings);
+    }, state.heroIds));
+  } else if (name === 'about') {
     mount(renderAbout());
   } else if (name === 'gallery' || name.startsWith('gallery/')) {
     mount(renderGallery(state.data, name.split('/')[1] || ''));
@@ -117,8 +123,11 @@ async function init() {
     mainEl.replaceChildren(renderError(err));
     return;
   }
+  try { state.heroIds = (await (await fetch('data/hero.json')).json()).ids || []; } catch { state.heroIds = []; }
   state.progress = loadProgress();
   state.settings = { ...defaultSettings(state.data), ...loadSettings() };
+  // Older saved settings listed genus and epithet separately; they are now part of the scientific name.
+  state.settings.fields = [...new Set(state.settings.fields.map(f => (f === 'genus' || f === 'epithet' ? 'sci' : f)))];
   if (state.data.fixtures) {
     document.body.dataset.fixtures = 'true';
   }

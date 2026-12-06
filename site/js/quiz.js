@@ -1,6 +1,6 @@
 // Quiz session logic. No DOM.
 import { FEATURES, MAX_PHOTOS_PER_FEATURE } from './config.js';
-import { FIELDS, FIELD_LABELS, effectiveFields, preferredFor, candidatesFor, genusOf, gradeField } from './grade.js';
+import { FIELDS, ALL_FIELDS, FIELD_LABELS, effectiveFields, preferredFor, candidatesFor, genusOf, gradeField } from './grade.js';
 import { normalizeText, sciKey } from './normalize.js';
 
 const DISTRACTORS = 3;
@@ -134,9 +134,9 @@ export function poolInfo(settings, data) {
 }
 
 // Text-only quiz: you are given one name and answer the other. Family can be added either way.
-// Given a common name: genus, epithet or full scientific name. Given a scientific name: the common name.
+// Given a common name: the scientific name. Given a scientific name: the common name.
 export function textAllowed(given) {
-  return given === 'sci' ? ['common', 'family'] : ['family', 'genus', 'epithet', 'sci'];
+  return given === 'sci' ? ['common', 'family'] : ['family', 'sci'];
 }
 
 // Returns an error message, or '' when the settings can start a session.
@@ -147,8 +147,8 @@ export function validate(settings, data) {
   if (settings.textOnly) {
     const picked = settings.fields.filter(f => textAllowed(settings.prompt).includes(f));
     if (settings.prompt === 'sci' && !picked.includes('common')) return 'Given a scientific name, you answer with the common name. Tick Common name.';
-    if (settings.prompt === 'common' && !picked.some(f => f === 'genus' || f === 'epithet' || f === 'sci')) {
-      return 'Given a common name, tick at least one of genus, specific epithet or full scientific name.';
+    if (settings.prompt === 'common' && !picked.includes('sci')) {
+      return 'Given a common name, you answer with the scientific name. Tick Scientific name.';
     }
   }
   if (settings.length === 'custom' && !(Number(settings.customLength) >= 1)) return 'Enter a session length of 1 or more.';
@@ -315,4 +315,4 @@ export function summarize(session) {
   };
 }
 
-export { FIELDS, FIELD_LABELS };
+export { FIELDS, ALL_FIELDS, FIELD_LABELS };

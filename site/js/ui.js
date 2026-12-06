@@ -1,7 +1,7 @@
 // Rendering. All text goes in through h() (textContent), so data never becomes markup.
 import { FEATURES, FEATURE_LABELS, config } from './config.js';
 import { h } from './dom.js';
-import { FIELDS, FIELD_LABELS, candidatesFor } from './grade.js';
+import { FIELDS, ALL_FIELDS, FIELD_LABELS, candidatesFor } from './grade.js';
 import { familyList, genusList, validate, summarize, textAllowed, listToCsv, csvToList } from './quiz.js';
 import { createGallery } from './gallery.js';
 
@@ -74,7 +74,7 @@ export function renderConfigure(initial, data, progress, handlers) {
     const p = e.target.value;
     const f = new Set(s.fields);
     if (p === 'sci') f.add('common');
-    else if (![...f].some(x => x === 'genus' || x === 'epithet' || x === 'sci')) { f.add('genus'); f.add('epithet'); }
+    else f.add('sci');
     set({ prompt: p, fields: [...f] });
   } },
     PROMPTS.map(([v, l]) => h('option', { value: v, selected: v === s.prompt || undefined, text: l })));
@@ -115,7 +115,7 @@ export function renderConfigure(initial, data, progress, handlers) {
     h('div', { class: 'cfg', role: 'group', 'aria-labelledby': 'cfg-4' },
       h('h3', { id: 'cfg-4', text: 'Answer with' }),
       checks('field', FIELDS.map(f => [f, FIELD_LABELS[f]]), 'fields', refs.fields, onField),
-      h('p', { class: 'note', text: 'Genus-level species (spp.) ask only genus and common name.' })),
+      h('p', { class: 'note', text: 'Genus-level species (spp.) ask for the genus.' })),
     h('div', { class: 'cfg', role: 'group', 'aria-labelledby': 'cfg-5' },
       h('h3', { id: 'cfg-5', text: 'Question type' }),
       radios('qtype', QTYPES, 'qtype', refs.qtype)),
@@ -341,7 +341,7 @@ export function renderSummary(session, handlers) {
   const table = sum.answered
     ? h('table', {},
       h('thead', {}, h('tr', {}, h('th', { text: 'Field' }), h('th', { text: 'Correct' }), h('th', { text: 'Asked' }))),
-      h('tbody', {}, FIELDS.filter(f => sum.asked[f]).map(f => h('tr', {},
+      h('tbody', {}, ALL_FIELDS.filter(f => sum.asked[f]).map(f => h('tr', {},
         h('td', { text: FIELD_LABELS[f] }),
         h('td', { text: String(sum.correct[f] || 0) }),
         h('td', { text: String(sum.asked[f]) })))))

@@ -1,13 +1,15 @@
 // Pure grading functions. No DOM.
 import { normalizeText, sciKey, sciTokens, editDistance, maxEditDistance, FUZZY_MIN_LENGTH } from './normalize.js';
 
-export const FIELDS = ['common', 'family', 'genus', 'epithet', 'sci'];
+// FIELDS are the choices shown to students. Genus is asked only for genus-level (spp.) species.
+export const FIELDS = ['common', 'family', 'sci'];
+export const ALL_FIELDS = ['common', 'family', 'genus', 'epithet', 'sci'];
 export const FIELD_LABELS = {
   common: 'Common name',
   family: 'Family',
   genus: 'Genus',
   epithet: 'Specific epithet',
-  sci: 'Full scientific name',
+  sci: 'Scientific name',
 };
 
 export function isGenusLevel(s) {
@@ -26,12 +28,13 @@ export function synonymsOf(s) {
 
 // Genus-level species (spp.) only ask genus and common name.
 export function effectiveFields(fields, s) {
+  // Saved settings from older versions may still hold genus or epithet: treat them as the scientific name.
+  const want = new Set(fields.map(f => (f === 'genus' || f === 'epithet' ? 'sci' : f)));
   if (isGenusLevel(s)) {
-    const wanted = ['common', 'genus'].filter(f => fields.includes(f));
-    const list = wanted.length ? wanted : ['common', 'genus'];
-    return FIELDS.filter(f => list.includes(f));
+    const list = ['common', ...(want.has('sci') ? ['genus'] : [])];
+    return ALL_FIELDS.filter(f => list.includes(f) && (f === 'genus' || want.has(f)));
   }
-  return FIELDS.filter(f => fields.includes(f));
+  return ALL_FIELDS.filter(f => want.has(f));
 }
 
 // The course-preferred answer for a field.
