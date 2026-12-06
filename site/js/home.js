@@ -11,7 +11,7 @@ function poolFor(data, feature, minRatio) {
   for (const sp of data.species) {
     if (sp.in_course === 'listed' || sp.genus_level) continue;
     for (const p of (data.photos[sp.id] || {})[feature] || []) {
-      if (p.width < 800 || p.width / p.height < minRatio) continue;
+      if (p.width < 600 || p.width / p.height < minRatio) continue;
       out.push({ ...p, species: sp });
     }
   }
@@ -57,7 +57,7 @@ const sourceLink = p => (p.source_url
   : h('span', { text: creditText(p) }));
 
 export function renderHome(data, onPick, heroIds = []) {
-  const all0 = poolFor(data, 'form', 1.25);
+  const all0 = poolFor(data, 'form', 1.0);
   const picked = all0.filter(p => heroIds.includes(p.id));
   const heroPool = picked.length ? picked : all0;
   const hero = slot(heroPool, {
@@ -69,7 +69,7 @@ export function renderHome(data, onPick, heroIds = []) {
   });
 
   const tiles = TILES.map(([key, label]) => {
-    const el = slot(poolFor(data, key, 1), {
+    const el = slot(poolFor(data, key, 0.75), {
       cls: 'tile-slot',
       caption: p => [
         h('span', { class: 'tag-main', text: label }),
