@@ -19,7 +19,7 @@ export const FEATURES = [
   { key: 'bud', label: 'Bud' },
   { key: 'flower', label: 'Flower' },
   { key: 'fruit', label: 'Fruit' },
-  { key: 'form', label: 'Tree form' },
+  { key: 'form', label: 'Growth form' },
 ];
 
 export const FEATURE_LABELS = Object.fromEntries(FEATURES.map(f => [f.key, f.label]));
