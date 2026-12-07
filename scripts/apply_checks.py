@@ -36,15 +36,24 @@ for cid, lab in labels.items():
     groups[(r['species_id'], lab)].append(r)
 review, now = {}, datetime.datetime.now().isoformat(timespec='seconds')
 per_species = collections.Counter()
+# Keep photos already published (unless since rejected) so updates only add images and git history stays small.
+prev = json.load(open('data/photos/review.json')) if os.path.exists('data/photos/review.json') else {}
+per_feature = collections.Counter()
+for cid, d in prev.items():
+    r = cands.get(cid)
+    if r and labels.get(cid, 'reject') != 'reject' and ok(r):
+        review[cid] = d
+        per_species[r['species_id']] += 1
+        per_feature[(r['species_id'], d['feature'])] += 1
 for (sid, lab), items in sorted(groups.items()):
     # round-robin across sources, one photo per photographer first
     by_src = collections.defaultdict(list)
-    for r in sorted(items, key=lambda r: r['candidate_id']): by_src[r['source_name']].append(r)
+    for r in sorted((r for r in items if r['candidate_id'] not in review), key=lambda r: r['candidate_id']): by_src[r['source_name']].append(r)
     picked, authors = [], set()
     for rnd in range(2):
         for src in sorted(by_src):
             for r in list(by_src[src]):
-                if len(picked) >= a.per_feature: break
+                if len(picked) >= a.per_feature - per_feature[(sid, lab)]: break
                 if rnd == 0 and r['author'] in authors: continue
                 picked.append(r); authors.add(r['author']); by_src[src].remove(r); break
     for r in picked:
