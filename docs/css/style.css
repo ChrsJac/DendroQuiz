@@ -205,3 +205,15 @@ body:has(.home-grid) .wrap { max-width: 100rem; padding-left: 2rem; padding-righ
 .fb-inline .fb-status { font-weight: 600; }
 .fb-inline.right .fb-status { color: #1e6b34; }
 .fb-inline.wrong .fb-status { color: #a1261b; }
+
+/* Embedded feedback form */
+.form-embed { margin: .75rem 0; }
+.form-embed iframe {
+  display: block;
+  width: 100%;
+  max-width: 40rem;
+  height: 30rem;
+  max-height: 85vh;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+}

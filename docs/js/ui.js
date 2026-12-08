@@ -432,10 +432,21 @@ export function renderGallery(data, speciesId) {
       : h('p', { text: 'No photos are loaded yet.' }));
 }
 
+const FEEDBACK_FORM_URL = 'https://forms.cloud.microsoft/r/nAL6GGWGHK';
+
 export function renderAbout() {
   return h('div', { class: 'about' },
     heading('About'),
-    h('p', {}, 'DendroQuiz is a tool designed for FO 2113. If you would like to submit photos or notice any error, please contact ',
-      h('a', { href: 'mailto:jcj479@msstate.edu', text: 'jcj479@msstate.edu' }), '.'),
-    h('p', {}, 'Photo credits are listed on the ', h('a', { href: '#gallery', text: 'species photos' }), ' pages.'));
+    h('p', {}, 'DendroQuiz is a study tool designed for FO 2113.'),
+    h('p', {}, 'Photo credits are listed on the ', h('a', { href: '#gallery', text: 'species photos' }), ' pages.'),
+    h('h3', { text: 'Feedback and issue reports' }),
+    h('p', {}, 'Use the form below to report an issue with a photo or species entry, submit photos, or ask a question. You can also ',
+      h('a', { href: FEEDBACK_FORM_URL, target: '_blank', rel: 'noopener', text: 'open the feedback form in a new tab' }), '.'),
+    h('div', { class: 'form-embed' },
+      h('iframe', {
+        src: `${FEEDBACK_FORM_URL}?embed=true`,
+        title: 'DendroQuiz feedback form',
+        allowfullscreen: true,
+        loading: 'lazy',
+      })));
 }
